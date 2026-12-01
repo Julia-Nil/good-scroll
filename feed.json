@@ -1,16 +1,276 @@
 {
-  "updated": "2026-11-30T07:08:54.536613+00:00",
+  "updated": "2026-12-01T01:29:12.825261+00:00",
   "count": 60,
   "articles": [
     {
+      "title": "The GLHS Society of Historians Club Explores Thomas Edison National Historical Park - TAPinto",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaE9yYXRrdlJOMHh1YUoxaURZVTE1aGZ3b2s0Yzd2bnJDWkdtb3FsUDhHcmVvMk1NNVFqUXpWOGRMOHh5Wldza2NjNDUwYk51SXZQWlkyZUZfakRvTTA0Y3dCOF9sQVVZcXAwRVZxaFZrMGhWaFk3RG1fNmNtR3dDMjJSakFnN0I5M1YtcU56RUpwcHhWZnlVdlpHcks1bEFoYk81cDJyWlgtSnBFaEZHMGFYVzNYOG5nSDd2ajd3VjBybEk0NzVmTzktSUdvVVNfcmExMVR3NnIwblpzMFVNQmVPdEc2VGMyZ0p1X2ZKYw?oc=5",
+      "description": "The GLHS Society of Historians Club Explores Thomas Edison National Historical Park    TAPinto",
+      "image_url": "",
+      "source": "TAPinto",
+      "category": "Technology & Inventions",
+      "published": "2026-12-01T01:18:35+00:00",
+      "age_hours": 0.2
+    },
+    {
+      "title": "What Is Borealpox? Scientists Issue Warning on New Animal-to-Human Disease - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWFyUGFWTk9nUkhNQXRoVThEMmtsRFNycUo3MlZIQTR4RlEyQ2preUVTYmNwem1BMnRNU3NRaVBxRnJaOUlrb1dIdFZ5aDlDM05WejJwbUY0RU9jd1JNZEY4NU12bWxvSHgwQkdOV3dRcm4yN1dWVmFqalphNHB0Tm55cGNtdHNZWW5kQThFV3ctQ0wySEF0TGlaRC1fMW9ibFFzTk94YVFuVzg?oc=5",
+      "description": "What Is Borealpox? Scientists Issue Warning on New Animal-to-Human Disease    Newsweek",
+      "image_url": "",
+      "source": "Newsweek",
+      "category": "Science & Medicine",
+      "published": "2026-12-01T01:04:00+00:00",
+      "age_hours": 0.4
+    },
+    {
+      "title": "WHO’s New Medicine Gamble - Sri Lanka Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yZUZDNFg0TC1tWGpiSFNwQlhFMVVNWnBuYXk1dHA1NXQ1NHJGVmowUi1CakJTbk1nNEJIVXFtSU9qSnhsUElpRk9IbkFxdGhoSkdqcEtPTFBBMlR5?oc=5",
+      "description": "WHO’s New Medicine Gamble    Sri Lanka Guardian",
+      "image_url": "",
+      "source": "Sri Lanka Guardian",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T21:30:39+00:00",
+      "age_hours": 4.0
+    },
+    {
+      "title": "Where discovery meets opportunity: Houston's healthcare and life sciences revolution - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcG9zQzlsMDVSbXVib0RZYVp4WTBtdFlhWlFrUDNHekNRbmV1c0Rva1VpTHZVVFhBVGFJbnVuaXh5QUd0YjJuYkp3b2lJRHBELU5rU294NmVGSkxvUDVhMzBCUVhNY0xvUk83Q1pPdUg0SkE2OXQ2aFhsTDZLTndhLW9vbENPLTlSS3pQU2c2eTI0NzVDX1EzOW84Smw2b1A5TVE?oc=5",
+      "description": "Where discovery meets opportunity: Houston's healthcare and life sciences revolution    The Business Journals",
+      "image_url": "",
+      "source": "The Business Journals",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T19:54:00+00:00",
+      "age_hours": 5.6
+    },
+    {
+      "title": "Gamers and AI identify two microbial signatures of bowel disease - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWlxbUZSQU9mYWZKUnRzYkJkVGgtUTVxbU00OHRjeDB2XzhkZmczLUtHcWUzTTN5NkY1R2ZSX1pOOGFCOG5LaEszd0VqM3cxeENWU05wbmM2SmJBOXlZUmpnVU9TWnlraFNjaHdibzZxUzF0cmdJU3ZNQ0kycGdWbGl4aGhReUtZZThrY0sxLTZrbFRMc1ZEMEh5bWZjMWJjT181bnA3LXFmdFFLM0drOG9R?oc=5",
+      "description": "Gamers and AI identify two microbial signatures of bowel disease    News-Medical",
+      "image_url": "",
+      "source": "News-Medical",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T19:19:00+00:00",
+      "age_hours": 6.2
+    },
+    {
+      "title": "Florida protects 2,200 acres by expanding wildlife corridors to save a rare native snake as Burmese pytho - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQemxWUDBFUVlLa2liVFRZWExLY3ZWWmxKN0U0YVJBYWNDYW85ZndsWFo4cjJRVmtWbjVQQTgwMGlLVnFOQ2RCZVhvMUtaVy16R0tSZUlncXhWTTU0TVR6alU1cWNWeEpKY29uNlIzNGppVV9BSGx2NUhpLVlyTnlHVXRacnF1R2ExZkZ2ZlZyNHl6RmtxV3I2UlhNa0tFN09tZi04VHFyNXgzM0VfNXE0dXg2R0ZoRTFVT1Y4LXBsRkNlV2lRc0M5N1JVd3BHdmZUM1VjMWxlSFZ6VHZPVE15MXMzV2lIQzA0R1c5TjdUUnAzOE9yQVlzU1g1MElhZEdzc2ZLNW5ZakxtT1VpOEpRenhqdmZ3SEdmTkdlX251R29rU254Y0w2akVNS3BtYTBoRWY00gG4AkFVX3lxTFAwMk1SMFVKLTkxeEZRRUF5aUppX2N4OTVYQTI1V1pOOVJIYTdibENjWGMwTnJFMTAtQk9pNzFNWGZTRlZVT3IwUkFzWVlEMGZNZ093blkzOEJLbWlBOVZERWc2ZUxBV1R5eXlSSWRhb3ZVTTNIQnlCV0VORGVFNlhiVXAxUzBkNl9BS25NRkFYU3VkYXBfUVZ3OXUwQ2I0UFB5bDZoUG5kSF9JMkc2T0RwRzVYMFRsVVVyVGRPUnBkWHJYY2V6SVJUckM2LVYwRXhKdlNOX04yZ0wyR1NSYnNLTXFRSE5iRURTMnFRQUJtUVdGLWhzX09OSFJHNjI4OFpUdG01eXlVQ2taN0QzcHRqdkJ6UzlVcGtWMUpkSzBEbFhMZVZncXdiQ01kRmNMWXl4RjY3bFlLNw?oc=5",
+      "description": "Florida protects 2,200 acres by expanding wildlife corridors to save a rare native snake as Burmese pytho    The Times of India",
+      "image_url": "",
+      "source": "The Times of India",
+      "category": "Wildlife & Conservation",
+      "published": "2026-11-30T18:32:00+00:00",
+      "age_hours": 7.0
+    },
+    {
+      "title": "Rik Obiso Named Inaugural Chief Development Officer of UVA’s Manning Institute - UVA Health",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzVaQjRMODYwb0pTUXByUFJxamZUMmZwT1RfVm44bDBiWERjT0ZhSnA1Um1QMUNWWEVRTjNZcUI1eFRtUzd0VG94aU1YWVhEQXQwQ2pMY3VjdU03RHBxaF9yNVRMYjRkTUFDdHd2dGxXa2dmQTRLX2JSZTZwZGJrY2NRZmNJU05sTi1PR0FCaWRFVE0tTFpjd2I2N016cUY1dXk2VWEyR3J2bGhXZUE?oc=5",
+      "description": "Rik Obiso Named Inaugural Chief Development Officer of UVA’s Manning Institute    UVA Health",
+      "image_url": "",
+      "source": "UVA Health",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T18:05:00+00:00",
+      "age_hours": 7.4
+    },
+    {
+      "title": "Zimbabwe, UN sign 2027-2031 development cooperation framework - ZBC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQam51bk14Q2MtUjdoVUFOSGhEQklVYlk1dXptR3JvUE1GSFJpT2VJemRKTU5KTktYY2VxblY3SjI0dm9rd25OOXZlT29wbmE4WnVvbFVyc2wxNDBRRHNpWUlhbzZmaGczVGVyQ1FhZ3FFS2NvWlNtWkowWnllN3NZbEI3NUpZSksycHVNdVZxU1k?oc=5",
+      "description": "Zimbabwe, UN sign 2027-2031 development cooperation framework    ZBC NEWS",
+      "image_url": "",
+      "source": "ZBC NEWS",
+      "category": "Economics & Statistics",
+      "published": "2026-11-30T17:26:19+00:00",
+      "age_hours": 8.0
+    },
+    {
+      "title": "India’s poverty paradox - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0NvX0duOTQta1FTWWluUDEyOUVUWU9ERzB3dF9tQ09mckRhVUdMMXdoZWNvcWVqRVRVcXR1UFp0ZVZIdTcybnc1RVd3M3djQUVvUzA0WFZkZ1FjR01kQmsxN0dna1Y5VThVUk5Bb3JTbHZQaHN0VENjaEhobElHOFF0RzZRQmhrcV9FS0V1QlVxcDNRdjFneUFXRzRrMDd2aDA4dC1xbnlfZnIt0gGyAUFVX3lxTE05Q3pWRHV4M1MwWV9zb1lmcEJRZzA5cVJHNXdldmNZOG9oMzV5WmZpZGdZaUZ4blhKcWxYZ3JlSXNUTXBfdnRsamQtNWtFaXA4RWg4N1UxREllQzFiSmhKVnRfczVjV1dXaUlzTmJLMm5Ybms4SmhrelFodWRoRVFDTUx1S3M5VHpJV2xNRlRoUU9YNHA5NVllY3MzNlRNdWhtYzliVDVyNkRPTFlfSTdveEE?oc=5",
+      "description": "India’s poverty paradox    The Times of India",
+      "image_url": "",
+      "source": "The Times of India",
+      "category": "Economics & Statistics",
+      "published": "2026-11-30T17:10:00+00:00",
+      "age_hours": 8.3
+    },
+    {
+      "title": "The Ten Best Science Books of 2026 - Smithsonian Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYThuX0RyQVpteHpCYnF1ZHV0cWpJb0VUb2kxc1N0SDBiQzlzWVdSOW8zZGI5TVoxc204ZnZCaDNWUzY3NjBma0tLdVV1cWtTTE9jX192bE1xdHVsd09ieThNNmpXOW1LZ3hGZGpsRnNoX2w5LVpId21TdjZLaWcxNUYwNzkwVmdUYVpUQ0JmWVNnTC10UEE?oc=5",
+      "description": "The Ten Best Science Books of 2026    Smithsonian Magazine",
+      "image_url": "",
+      "source": "Smithsonian Magazine",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T17:00:00+00:00",
+      "age_hours": 8.5
+    },
+    {
+      "title": "India’s Poverty Paradox: How Modi’s Statistical Success Obscures The Economic Distress Of Millions - OpEd - Eurasia Review",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjJ3V3ZWN2hMaVhVQUZZMTJVWllGYkJLekNadmdLQVpLR01QeURoYUtacU1DRDI1OTlPX19TTU1ubUpmTkMtV0tDZldVQnd1UVJuaG1femk1TWl5SG9SYlRocXRNSEtHaHhfUmkyalVFMFA3d0lmQmRTbEluTGk5NHZGQTd1MU9xUDNXZm44Q3RJWXFfX2k2T3ZjWW9CQzNmQjhhY2gtU1ZEelN1NG40QWJ0Ykx6WGJ6aTdFY3cwWGZaUFRwSmNsSGt2enktSkFQUlVuMDZEbw?oc=5",
+      "description": "India’s Poverty Paradox: How Modi’s Statistical Success Obscures The Economic Distress Of Millions - OpEd    Eurasia Review",
+      "image_url": "",
+      "source": "Eurasia Review",
+      "category": "Economics & Statistics",
+      "published": "2026-11-30T16:34:53+00:00",
+      "age_hours": 8.9
+    },
+    {
+      "title": "10 American Animals That Came Back From the Brink Thanks to Conservation - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT3d5ME9IbjdoVDdEQ0QwdklFb05YZDhNUHNjYW5hRzJXV0lNSllFam1OX3BmQ2J5WVFzdmU0VlRLLWQ2cGJqbTVOS3MybW9aY3A1T2FIQlFsU0h1QmZkbFpoQnZGU3ZvcVlGcDhwaU1vdENtSExSa0NHX2JuVEIxYnJUa1VWSlNqbGdETnRIczJJaTBpOTZ6NW5SQ0xTWGY2LWtMMW9oN1lYc0QtLVBWckhSZjhSZk5mUnBqNEJPM2VSdTNfbVB6NHp4d19OaFBkMlRiemw3NEtTMTRyNHA1LQ?oc=5",
+      "description": "10 American Animals That Came Back From the Brink Thanks to Conservation    NewsBreak: Local News & Alerts",
+      "image_url": "",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Wildlife & Conservation",
+      "published": "2026-11-30T14:35:42+00:00",
+      "age_hours": 10.9
+    },
+    {
+      "title": "The changing economics of medical innovation and the future of patient care - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0diMC1KdlF2TVlUWnBITnRKSUlTV1JxRkl3emlGVUhfNmU0cG1zLVZIQW9EY2ZhcjlSZFpsd1JscU4xaTZra1pRQWoyUEhIaHJ1Z0ZJamJsLVFzQUdNcEtFSWx6ZzVmQ05NeWYyX0FHdHVETE5PcGx0UWl3aDluTG1BMWR2aVY2bFRpNTAtQkVGQTNuYnd1cw?oc=5",
+      "description": "The changing economics of medical innovation and the future of patient care    The Jerusalem Post",
+      "image_url": "",
+      "source": "The Jerusalem Post",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T14:32:04+00:00",
+      "age_hours": 11.0
+    },
+    {
+      "title": "World Life Science Conference: AI opens new chapter for accessible healthcare - CGTN",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vSlFhaGFpRmd1NUNmcng5Q2Q4cC1qd1gyVG81NkMxR3h2LXdlR2FqX2F5bHlaM0EtcGR6YXk1NFNYVDNoQlZnX0Z2SGFHVmhwdXhEX1M2dTZhWVFPWHE0alRSTkFhVnFDcUNXakxmd3NJa0ZlTUZxUw?oc=5",
+      "description": "World Life Science Conference: AI opens new chapter for accessible healthcare    CGTN",
+      "image_url": "",
+      "source": "CGTN",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T14:26:15+00:00",
+      "age_hours": 11.0
+    },
+    {
+      "title": "Positive News You Can Use: Cleaner Waters, Greener Futures - EarthDay.org",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXYtWjJPT2E2Zi02TVdzZHlRdWVCOTAyN2VmSnNLMzRSTS0yMHZkcFpMYXg0TEtIZUdseE51S2lfZVBlMWVVRjQ4ZEpiQjRwcHZiT18tN2IwVjdMV1VHS0V3Q2JreFNjQkQwemozbDI2aXBpSVZHTC1YeUVRU0tVUXJ6TVItT3lSS3c?oc=5",
+      "description": "Positive News You Can Use: Cleaner Waters, Greener Futures    EarthDay.org",
+      "image_url": "",
+      "source": "EarthDay.org",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-11-30T13:54:21+00:00",
+      "age_hours": 11.6
+    },
+    {
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbldrMXJuaVlCZXk1aXFzaGctT0I2azluNlI1eHBMQi1Xd0VVZk0xVUczbUxvRElXZzFlUWpGVFI0eUlOUkhIbzZFcXJ3WklTd2lWc3lub3VMZXpPNktJZXpGRGN5eHVDMVJNZHlnQQ?oc=5",
+      "description": "Scientists challenge a Nobel Prize-winning theory of how we hear    Science Daily",
+      "image_url": "",
+      "source": "Science Daily",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T12:48:01+00:00",
+      "age_hours": 12.7
+    },
+    {
+      "title": "India's Poverty Debate: Beyond the Numbers - Frontline Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1hvUVdmeExrcWUwOGw5WUlZZHlKdW81Rjk4VEhQenQzQnFublBJZkNBQ2dsejZSc2JxQjBFbGMtQmF5YmdpcXhWREJfaDVnS2NRajUydnBDb1ZqdF9jS1ZCbTl5VFZTSlRGNEdBeEhJZC01ZUZJOEh1YU4zR2hPLTJTd0RqU2p3QjJBb0Q3Xy1FWV9ieHE4S01nUHpzU3lManI4M2RYTHdFd9IBsAFBVV95cUxOWVU4YXY3SmxEdG1ualUwb3RCdzN3OE1CNXJJMzFXdV9WRFdsQ3paQWY2b012bVZTVGpsX2J1dU1tY01JdDNoZjBDclBKb0MtUVFBd1ZJMEcyNnItWHRZMzVMdWJZQTNKeHhpUU1XS1ptMk5Jb3QxVVJiNnlHYllLNVlwTHhsR3BDYVJQUWs2ZTcxdEhzN0VjYlVXOTVNMmRsb3pkXzVMMW9NN3JuOWdtaw?oc=5",
+      "description": "India's Poverty Debate: Beyond the Numbers    Frontline Magazine",
+      "image_url": "",
+      "source": "Frontline Magazine",
+      "category": "Economics & Statistics",
+      "published": "2026-11-30T11:53:32+00:00",
+      "age_hours": 13.6
+    },
+    {
+      "title": "KMC unveils roadmap for a climate-resilient Kathmandu - myRepublica",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmJMelhfMi1jUUZCLW5ac1EzRnhKYl9yaC1lYlo0UW92ODFfOW1OejVmeWlQZjl3eW1QT1d3UXhsdUxBMlg3M2ltaTBTc25jRDloUV9kY1NsZzZWVHBlV2ZBNVFsb3hUNkQweUV6T2lfeDlnc2hyclNNbE1Nd29lVHdpMDRiNWtRb09WSFQyVzEwdHJSQjRXM0J3OWh0ZE5jR0kwejJCSzFIRzZ6?oc=5",
+      "description": "KMC unveils roadmap for a climate-resilient Kathmandu    myRepublica",
+      "image_url": "",
+      "source": "myRepublica",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-11-30T11:44:57+00:00",
+      "age_hours": 13.7
+    },
+    {
+      "title": "Philippines poverty decline tests labor market and social protection durability - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0RpMXdCSnpBdGxGZFlnRjV2UnZZSE5hWXQtblNzaC1BdU1zQklXZU00ZThBeVk3SUR4N3R3Yk44YWR0STg1TnM5LWhOQlVER2hlMVREd01FOGRYUmRlcGR2bWxsbm1MRmZVYS1hbGZVSERpZjlhTjRCYl92TGpUamtOcDhnLWJPNnVxMGFhQ21LU0UzWXV0NGdqcTczUnc?oc=5",
+      "description": "Philippines poverty decline tests labor market and social protection durability    Traders Union",
+      "image_url": "",
+      "source": "Traders Union",
+      "category": "Economics & Statistics",
+      "published": "2026-11-30T10:40:39+00:00",
+      "age_hours": 14.8
+    },
+    {
+      "title": "A single injection could help stop osteoarthritis in its tracks - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5",
+      "description": "A single injection could help stop osteoarthritis in its tracks    Science Daily",
+      "image_url": "",
+      "source": "Science Daily",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T10:28:23+00:00",
+      "age_hours": 15.0
+    },
+    {
+      "title": "HIV Research Saved My Life. It Could Save Yours, Too | Opinion - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSExYY2JjNGI3cUJFUnRadzFqZko1TmctM1Y2TTBVa25QVEpkTlNkNl9uV2tJS05qbTJRMS11M3dYZGR0WjFXNy10VER5SWxBY3NjU0RuTGQ5aTNhTG9uS0d5UmZLbzVkajdxSk0xYlhJLWRpRm1LRlZ2SFlWSjY0WmtnaEM5ak9NMHpNOW8waEhKUUtlWlZr?oc=5",
+      "description": "HIV Research Saved My Life. It Could Save Yours, Too | Opinion    Newsweek",
+      "image_url": "",
+      "source": "Newsweek",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T10:00:00+00:00",
+      "age_hours": 15.5
+    },
+    {
+      "title": "Landmark World AIDS Day Event at the United Nations Honors 30 Years Since the Breakthrough Treatment that Turned a Death Sentence Into Hope - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYXNJUkRRNHBsdHBjNkMyYXFscWM2WElzenlSamR6LVVvcTc0U2l1X2NXdU4wdjdDYXRLYUdrS1BZR3diUmVjUlZQbU96Y3o5TVR4YVlmUC1Bb2J3bXRia082bUxZOXB6WFJxa2I5bkdReXhxQmtlRE1hR2FMOG5OX185Smg0b00wTDhUMzhxem90a3dLN05kd3pzY0RGOWdaWElCNlF6TjJBZmJ6cHRtZm1LVU1LQndnZ2l3NjlidUJSN3VlYTVidXZIbmE3NmNVRmN0cXY3bHhiYUZ0TEtiYkhxWG9xREZSVTl5aFBiWk5mM082QlF0cFg5Z1RyZzI2dmh4VnI1M1JFNlBST3RMX1hiUGRjcUZRdm4wMzVSMlE?oc=5",
+      "description": "Landmark World AIDS Day Event at the United Nations Honors 30 Years Since the Breakthrough Treatment that Turned a Death Sentence Into Hope    PR Newswire",
+      "image_url": "",
+      "source": "PR Newswire",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T10:00:00+00:00",
+      "age_hours": 15.5
+    },
+    {
+      "title": "Helen Rees: Four decades on the frontline of SA’s HIV epidemic - Business Day",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGVpV0hKN0k0aEdLTF9EMHIxTG8xUlh4djFiTnd6VTl4WGZYYXFUYVJJOC1YcG1yaXV2VWVvVkpuT3VvY3VZRHNoWVktb3VtRDYwc0NaaVA0SGo1MkJiM05UakEtcHR4eDRIaXlXX0U2Mnlpc0ZaaDdTbVUtY1VfMmwyU21NRVpwNjFxLVRDRWZIRTIwQkVGX1pLQmVaSVNtdEtIMGZfckNrbHhwNXdNTU5fdko?oc=5",
+      "description": "Helen Rees: Four decades on the frontline of SA’s HIV epidemic    Business Day",
+      "image_url": "",
+      "source": "Business Day",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T09:47:47+00:00",
+      "age_hours": 15.7
+    },
+    {
+      "title": "Sent back to the Galápagos after about 30 years at the San Diego Zoo, this tortoise went on to father more than 800 young - Futura, le média qui explore le monde",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVnlPeV8tVjNyaXl3dEdSVlVUNFNpQnJUclBoYWRtN0ZYaUU4VW83QldlSzgwaDYtV0J0RVMzNmo3ZlpYWkFoTm1tdnVkMjk3STB1S1FWeE9ISl9qT2NYdWVxMTBxVll2N0RtM2llVU51YTBIek4tVmdJYkVUTEtvNGhzX1BPQjZxSzVNSHF4X1JONzhtbklfNW1NNHZCZTJjVGNXeERNakRjVHJJSkRKcndFbWRJckRrQXdEV1NjLTlqOERCQWFyM3gtNHlHRTVKZGlMekRNM0ZDcks0X21WUkZLWmFhaDJONTZxTjYzQTNUV3QwVjZsNDdn?oc=5",
+      "description": "Sent back to the Galápagos after about 30 years at the San Diego Zoo, this tortoise went on to father more than 800 young    Futura, le média qui explore le monde",
+      "image_url": "",
+      "source": "Futura, le média qui explore le monde",
+      "category": "Wildlife & Conservation",
+      "published": "2026-11-30T09:29:39+00:00",
+      "age_hours": 16.0
+    },
+    {
+      "title": "Curiosity drives discovery and medical advances for the benefit of humanity - CGTN",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbm54ZlB6Sm00R1pCZFk1ZVc4TEtIckF1bGgxbmxaWkZhbnZTdnFxUG15Wk5iUG1ROHdJY25QcE8yVjhHVDY5ZGFKR1BHVUZjLTQ5T1N5aWVFQThvcERlS2FtdklqaE9iY1VWNEVEYTU3MUlsZF9SZERRTjRZVFkxSWp3WFFWSzliSVF6TjRjazFCUW5ld0F0TmUtZ2FQMHB1dU1XWWQ2R0RCdjJlbU44SlYzb2taT1R4?oc=5",
+      "description": "Curiosity drives discovery and medical advances for the benefit of humanity    CGTN",
+      "image_url": "",
+      "source": "CGTN",
+      "category": "Science & Medicine",
+      "published": "2026-11-30T07:35:51+00:00",
+      "age_hours": 17.9
+    },
+    {
+      "title": "Climate Action Week concludes, issuing Kathmandu Declaration - The Annapurna Express",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lOHYtMTBRUTM3ZGVuek9LNVRURzkwdDJNR1QtTHd0OFVadHBTX1NpWlBLX01LWG1SRjhNYi1JdnlnT2FvTjdCMWlCMDdZYnJPelVUQ3RRSQ?oc=5",
+      "description": "Climate Action Week concludes, issuing Kathmandu Declaration    The Annapurna Express",
+      "image_url": "",
+      "source": "The Annapurna Express",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-11-30T07:09:56+00:00",
+      "age_hours": 18.3
+    },
+    {
       "title": "Kairos Engineering to present clean-air solutions at India ITME 2026 - Fibre2Fashion",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWJCZmdyNmZXdmlDTjYzV2lIWWdkTlNTMklHMEM4RjRPZjZuTTc4Sk5rZnUxTUluME9aSUF0VjJKTmpZV2xDSXZhOFdJMjA4b2tYWXl3MEN2ZExKVmJpNEpIdE43ZHJhN3R4U0J4NUlRRm9BZHV6REp0SEx0c003MXFLUFdYX3BIdTRQM3lTMnFwUnEwT0FjUGdybUxwbFlSWGtIQjQtU3lzOE50MURJUi1DX3pNaHFkWmFNaVVySEFMRmZDUzVYWVZLc2J3Smc0a2ZybUlB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnRfdmtxMGVzTVo2cHAxcjlmc0hyNEJGaTFmZTh2alRDTXVDazBISEotd2dCOGhQRDF6bnBVOGtzakFhOVRETzMteW9xUkRoX05wNGY2Rkx3T2hKaFlYY3cxaEpvOW5Tc3dHZHV6QlVkcnY3QTc4Q2U3RF94WFd1eFVBVE5LZmxTc3BENmdNMzNQbC1FdG5oVG5BMG1QWnlxSmtMTGU4d21KN0E4VEhWSlRqazJGWk5QUnJYN3lweHRxakxyX2p2NzhwbDJXRy1HY3FqRGczdXhmWlU1X0pacTFZWQ?oc=5",
       "description": "Kairos Engineering to present clean-air solutions at India ITME 2026    Fibre2Fashion",
       "image_url": "",
       "source": "Fibre2Fashion",
       "category": "Environment & Climate Solutions",
-      "published": "2026-11-30T05:15:59+00:00",
-      "age_hours": 1.9
+      "published": "2026-11-30T05:08:59+00:00",
+      "age_hours": 20.3
     },
     {
       "title": "Arabian leopard population doubles under Saudi conservation program - Qazinform",
@@ -20,7 +280,7 @@
       "source": "Qazinform",
       "category": "Wildlife & Conservation",
       "published": "2026-11-30T04:19:25+00:00",
-      "age_hours": 2.8
+      "age_hours": 21.2
     },
     {
       "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off - news - Mongabay",
@@ -30,17 +290,7 @@
       "source": "news - Mongabay",
       "category": "Wildlife & Conservation",
       "published": "2026-11-30T02:07:36+00:00",
-      "age_hours": 5.0
-    },
-    {
-      "title": "RIST Distinguished Scientist Award 2026 to four Scientists from Manipur - E-Pao.net",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHlWNmVIVnd6Z2VabmdReHduM2Y3bkNpTmJUTnZDWllwNzB2V05JbVFfY09qWFp5MTMtZVB1V2dtSWpIcU9XWVZsNjJaZUNKMFJCTFhrVXBpUDZOakt0eTBOWTN2d3djejRfazlxend1R3dFY1dzNm1UU3RCNUtIV0JGWXhZQ25oMDJLZVdBZ2haeGRwMjJFQ0ctY1BaQlJNS0o4NXMxNXMyV2dldEpUVlZJS0tta24yQkloT1h3eFA0U0V6czI1TDZ5M0hFWk9pb1ZMeUIxUWZqYTYxY3FEMG9NQWVZUQ?oc=5",
-      "description": "RIST Distinguished Scientist Award 2026 to four Scientists from Manipur    E-Pao.net",
-      "image_url": "",
-      "source": "E-Pao.net",
-      "category": "Science & Medicine",
-      "published": "2026-11-30T01:43:27+00:00",
-      "age_hours": 5.4
+      "age_hours": 23.4
     },
     {
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why - Science Daily",
@@ -50,37 +300,17 @@
       "source": "Science Daily",
       "category": "Archaeology & Anthropology",
       "published": "2026-11-29T13:37:46+00:00",
-      "age_hours": 17.5
+      "age_hours": 35.9
     },
     {
-      "title": "WISH 2026 opens in Qatar, placing the future of global healthcare in the spotlight - Times Kuwait",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV09VMUJrX25EcFNyc2UxTHB2cGFLVkpLYWs1TjFDOHJYdUt5NUlLX3FmMWhvOXdZTDFKMHpua19jZnRuY0Z3T2xoVlJ6ME1UN0llZG5WWDJEN2taYkZ1QTJUdjYtNjdTY1EzUWZISUlnOUZvMWVuUHpQaERGWGt2cTlCcDhjZEg3X29hLTdPeWZwbTZmaHFVYzlNcHBEQU40S2VvT2I4V1NoZw?oc=5",
-      "description": "WISH 2026 opens in Qatar, placing the future of global healthcare in the spotlight    Times Kuwait",
+      "title": "Memory loss may not be the first warning sign of Alzheimer’s - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5",
+      "description": "Memory loss may not be the first warning sign of Alzheimer’s    Science Daily",
       "image_url": "",
-      "source": "Times Kuwait",
+      "source": "Science Daily",
       "category": "Science & Medicine",
-      "published": "2026-11-29T11:33:17+00:00",
-      "age_hours": 19.6
-    },
-    {
-      "title": "How India's Medical Innovations Are Reshaping Healthcare - OC Academy",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHhWWlpfWmhoNGtyenVyZ0thM1p6OVpzUmR0YVpaQmNtLTFtVXk0N2QtdXE2aktOQ3RsV25WOWdzUG0xSkJ4VDZfejhOb004ajRLVUp6ZjlseU5VeTVSWldrVE1JVE1PODBBQ1VWR1djMjlLR3FCQmFTb1Y5TE5ybg?oc=5",
-      "description": "How India's Medical Innovations Are Reshaping Healthcare    OC Academy",
-      "image_url": "",
-      "source": "OC Academy",
-      "category": "Science & Medicine",
-      "published": "2026-11-29T11:07:49+00:00",
-      "age_hours": 20.0
-    },
-    {
-      "title": "NIH Research Team Lays Groundwork for New Treatment of Niemann-Pick Type C in Infants; Drug Approved for Deadly Neurological Disease - Sierra Sun Times",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNS0FOTHM2Y2Y2Qk1sZ1BxcUZsZFYyM1VIMGFDS1RYMndrandHa2ZaVmplbjZFX0VjSHRxTUFHaXc5c3RJaHV1UDdwc0wtLWRPM0tZbkx2d25wQlFBTGUxUXBHSGtrZDJ0N2tTU1AwbkxLSWpTZkFiekVTRUR0d2VxYUNWVlNEbld3bGItVFVMblIyQ19qM01zMUZhZnc3VWIwZ2VXV2hQUkxWNjFlRENYNDNVVGJVaUVvck5WNVltcHlVbHRjejhmRlBvYUlVam1rdE53eWlwTEVCZU53LU14QkFuYll4Yk5oUEFYUmNzVUdpbE96eTV1OTJaZ09EM2NCTWRpZFdxVmxaZ3NxemhGOVQwcTZZd21EUklhRkhLbnpQTWdFdHdhQkd3?oc=5",
-      "description": "NIH Research Team Lays Groundwork for New Treatment of Niemann-Pick Type C in Infants; Drug Approved for Deadly Neurological Disease    Sierra Sun Times",
-      "image_url": "",
-      "source": "Sierra Sun Times",
-      "category": "Science & Medicine",
-      "published": "2026-11-29T10:41:32+00:00",
-      "age_hours": 20.5
+      "published": "2026-11-29T13:18:47+00:00",
+      "age_hours": 36.2
     },
     {
       "title": "India Posts Highest Growth, Lowest Inequality Among Major Economies: EY - Dainik Jagran MP CG",
@@ -90,17 +320,7 @@
       "source": "Dainik Jagran MP CG",
       "category": "Economics & Statistics",
       "published": "2026-11-29T07:58:14+00:00",
-      "age_hours": 23.2
-    },
-    {
-      "title": "Beyond the lab: Making medical innovation accessible to all - CGTN",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlZPSUJsOXA2SERrVDg0N0kyMU4wUEptZzQ1NkhNYzN2NmZMdUxIVkFsUjhPX2RWYU1hdlJ6UjZna0xMRi1jd3B1OHlqUTY0eWVzYVBvMmtTMmpySHlBVEsxRTRPc0xlc09RdUxIYUVXNVNpQVYzRnBob3h2NWtJRWtnc3JiS01KMzlyWHZabG1hMl9BTm1JMTRiaTdsSmd2RlR1NkVhR2x4N3lZUmc0d1gzRU9PUQ?oc=5",
-      "description": "Beyond the lab: Making medical innovation accessible to all    CGTN",
-      "image_url": "",
-      "source": "CGTN",
-      "category": "Science & Medicine",
-      "published": "2026-11-29T07:45:49+00:00",
-      "age_hours": 23.4
+      "age_hours": 41.5
     },
     {
       "title": "India moved 49.6 crore out of poverty since 2011, has lowest inequality among peers: 5 takeaways from EY report - Zee Business",
@@ -110,7 +330,7 @@
       "source": "Zee Business",
       "category": "Economics & Statistics",
       "published": "2026-11-29T07:13:17+00:00",
-      "age_hours": 23.9
+      "age_hours": 42.3
     },
     {
       "title": "Why damaged nerves struggle to heal may come down to a single protein - Science Daily",
@@ -120,47 +340,7 @@
       "source": "Science Daily",
       "category": "Science & Medicine",
       "published": "2026-11-29T00:59:59+00:00",
-      "age_hours": 30.1
-    },
-    {
-      "title": "One million participants: UAE Genome Programme ushers in a new era of precision medicine - Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWWxUUDhNZFhWWVBsVTlQU2JoX0lJVDNUdzB1VFRXbl83bk9VQlptYUVCTWFaN0lMdVJnbG1MSjhCRUM5ZGljdGVpMkpBS0txRi1reFZlakFacjhtczExZ1I1S1VxU0RWNTUwOVZBQk9wMG54N2ozTFFwUHZaMkRlVG9nTEZLNDREUy1YY0YxTU9kd19td0tMTy13WVY5MlZPY1pkMWdtS3lLQTd2VW0wNmxKQnBRa2ZPd2trWk94dXZRWVRjTTdZdHdPY9IB3gFBVV95cUxONXI5bEJkVzg2amdHV1dhYXZyN01LcDVwMkZXNFBtQjZUY1pVTDFvV2RqenlNaUpWSEQzZHFYbEVrMk5Ya2NmWWVHekpyU2NYQnRwLXZ0TEtiU0xKUzZkc1kyck1HbngzQlh6UngtZ3RpZXlXWHRJTGdJNXBWU2lueEJTVmhOeTVUaWFhOUIxbW9iMHY2NFI5WDNUaVVES3RRYUNDdm9Lbl9KRW5vcjB4c0ZCemVfc1pISEhheHBUZGNWNzJUWUFCN2lOc0QySDh4Z1A5M05WUHp4NTlIcnc?oc=5",
-      "description": "One million participants: UAE Genome Programme ushers in a new era of precision medicine    Gulf News",
-      "image_url": "",
-      "source": "Gulf News",
-      "category": "Science & Medicine",
-      "published": "2026-11-28T16:14:14+00:00",
-      "age_hours": 38.9
-    },
-    {
-      "title": "Difficulty in Learning New Information Could Be an Early Sign of Dementia — Here Are 3 Red Flags - Discover Magazine",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOUQ1RzFKYmlNcUxhWS1kNjhWN1VQR0ZGZlRIWHk4TG5vZXJ6c0VtZjlpLWVlVTZZNDc4cWE3Uk9HM0tvNDNSaHpPVUJPMmwwbnhmUXg5NnI3ay1GRDN3WHppckd3QldiRmRjbWk3WXNKU25qSURKNmo1VGdDQ2NCOWc2NjFkMFQ1Z01NVjdhVUJZNEdsazlqRkpkT2d4cWVDb2I2NEdQTENkX1A0SV9HVk5LR2ZXLTR5YkdNOUQ4TFU4aDAxcFNkTm1OTFpQQQ?oc=5",
-      "description": "Difficulty in Learning New Information Could Be an Early Sign of Dementia — Here Are 3 Red Flags    Discover Magazine",
-      "image_url": "",
-      "source": "Discover Magazine",
-      "category": "Science & Medicine",
-      "published": "2026-11-28T15:06:27+00:00",
-      "age_hours": 40.0
-    },
-    {
-      "title": "New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5",
-      "description": "New cancer drug tears down tumors’ walls and unleashes the immune system    Science Daily",
-      "image_url": "",
-      "source": "Science Daily",
-      "category": "Science & Medicine",
-      "published": "2026-11-28T12:56:32+00:00",
-      "age_hours": 42.2
-    },
-    {
-      "title": "NSW Honours Researchers for Advances in Science and Cancer Care - www.suaralandak.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hYVphNlpVSS1LSVRzVlROc1JhMmlBalZhU0NxX25TQXhTMmNCWmZ6RU8zRXNmdVhONlJlaUJmbEtSblZ6YXBHcHVjbFQ2Zzd6QlhVamIwREY4SHg5NkNkZ3VmNU1OVHJPNHUzdFNja1Q4cGJ3VFZGRktR?oc=5",
-      "description": "NSW Honours Researchers for Advances in Science and Cancer Care    www.suaralandak.co.id",
-      "image_url": "",
-      "source": "www.suaralandak.co.id",
-      "category": "Science & Medicine",
-      "published": "2026-11-28T10:58:23+00:00",
-      "age_hours": 44.2
+      "age_hours": 48.5
     },
     {
       "title": "Knowledge Nugget | Cheetahs, Vultures, Tigers and Rhinos: A quick look on how India is protecting its wildlife - The Indian Express",
@@ -170,7 +350,7 @@
       "source": "The Indian Express",
       "category": "Wildlife & Conservation",
       "published": "2026-11-28T10:42:28+00:00",
-      "age_hours": 44.4
+      "age_hours": 62.8
     },
     {
       "title": "India Transforming into a Global Healthcare Powerhouse Through Indigenous Research, Innovation and Affordable Advanced Treatment; Dr. Jitendra Singh Calls for Judicious Balance Between Clinical Medicine and Technology-Driven Practices - www.pib.gov.in",
@@ -180,7 +360,7 @@
       "source": "www.pib.gov.in",
       "category": "Science & Medicine",
       "published": "2026-11-28T10:21:00+00:00",
-      "age_hours": 44.8
+      "age_hours": 63.1
     },
     {
       "title": "UK Defra Allocates 2026 to 2027 Water Environment Improvement Fund Grants for Catchment Restoration - CASRAI",
@@ -190,17 +370,7 @@
       "source": "CASRAI",
       "category": "Environment & Climate Solutions",
       "published": "2026-11-28T09:33:03+00:00",
-      "age_hours": 45.6
-    },
-    {
-      "title": "WISH puts the future of healthy living in focus as Qatar hosts global health leaders - Times Kuwait",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeFREeDVCbDUyVllPVzhCZGlSbVBqc0RwSHpOb3JheVR5bmFYd2pOcXpoVzJVazczYVprdzNMV0tkZUhqN193MEJadHZRYUVjUDV3VkVQckZFeVBKWmF0bHNRUVMxME1ONy1FeUV6c2NKeDJVckpySFhhZ2l0Qy1ndlJXZXlhcUd0eFlJMHhVYkpoczRMbGFGdmpxUkc5bVlEZXNDeXVVWUI4MFJkN0E?oc=5",
-      "description": "WISH puts the future of healthy living in focus as Qatar hosts global health leaders    Times Kuwait",
-      "image_url": "",
-      "source": "Times Kuwait",
-      "category": "Science & Medicine",
-      "published": "2026-11-28T08:42:07+00:00",
-      "age_hours": 46.4
+      "age_hours": 63.9
     },
     {
       "title": "Reforestation offers forests a chance to 'heal'. - Vietnam.vn",
@@ -210,17 +380,17 @@
       "source": "Vietnam.vn",
       "category": "Wildlife & Conservation",
       "published": "2026-11-28T05:34:49+00:00",
-      "age_hours": 49.6
+      "age_hours": 67.9
     },
     {
-      "title": "Promote improvements in the investment and business environment. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNUtEZ3gtQzROVm16QUVvR3g4VjBjM0pmaXZLLXNmdExpdm1ibkZkMWliblE4ZU5kc1FveFdSd1VNYTJqZC14NlVENXpObU4tenlObUdDMUZtR2NaWm5FbXFSZjBEMnVwUE94RGRmRk44OTI2WW0tQk5idVd5dw?oc=5",
-      "description": "Promote improvements in the investment and business environment.    Vietnam.vn",
+      "title": "Huawei Highlights Patent Licensing and Open Innovation at Seventh IP Forum - Caixin Global",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHEteTBJVl90Zm1NQTdjOS0teTZ3VEFPOW14ZTMxdW16VkVwRS1vZFdtMk5BTl9IMGoyaWlVYWhtWURIck04X2lhc2dhckFZY2JjdF9ORGMtQnNfbHZrMGVQTjJ2WHh5Qm54di1vWkNVNUYwNTVWT2pNdkktQ0hnb3RDSlZXUTFBamVKcjhCSlF0RDhWQXNpRXNjODZScUh0bWdFUldHanZpbnQwbEl0N2hwYS1ZOU1Ld18zWHZTaFd5SFlNckZmMA?oc=5",
+      "description": "Huawei Highlights Patent Licensing and Open Innovation at Seventh IP Forum    Caixin Global",
       "image_url": "",
-      "source": "Vietnam.vn",
+      "source": "Caixin Global",
       "category": "Technology & Inventions",
-      "published": "2026-11-27T23:29:06+00:00",
-      "age_hours": 55.7
+      "published": "2026-11-28T01:20:00+00:00",
+      "age_hours": 72.2
     },
     {
       "title": "Bombshell Discoveries At Wyoming Mammoth Site Could Change Human History — Again - Cowboy State Daily",
@@ -230,47 +400,17 @@
       "source": "Cowboy State Daily",
       "category": "Archaeology & Anthropology",
       "published": "2026-11-27T22:47:00+00:00",
-      "age_hours": 56.4
+      "age_hours": 74.7
     },
     {
-      "title": "Huawei Highlights Patent Licensing and Open Innovation at Seventh IP Forum - Caixin Global",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHEteTBJVl90Zm1NQTdjOS0teTZ3VEFPOW14ZTMxdW16VkVwRS1vZFdtMk5BTl9IMGoyaWlVYWhtWURIck04X2lhc2dhckFZY2JjdF9ORGMtQnNfbHZrMGVQTjJ2WHh5Qm54di1vWkNVNUYwNTVWT2pNdkktQ0hnb3RDSlZXUTFBamVKcjhCSlF0RDhWQXNpRXNjODZScUh0bWdFUldHanZpbnQwbEl0N2hwYS1ZOU1Ld18zWHZTaFd5SFlNckZmMA?oc=5",
-      "description": "Huawei Highlights Patent Licensing and Open Innovation at Seventh IP Forum    Caixin Global",
+      "title": "Building Electrification Explained: Costs, Mandates, and the 2027 Grid Reality - Environment+Energy Leader",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGs5WXVHWjZhQjhDQmdseU1PZ1NfUE9zTVZIQkJaRVQ5RS1QUEZBeTRvRXVIY2RtZzhrekVGczJwdW1MQXpMYXJQY0JVcTNVM2M1RzU2cXVaRnFkaGttNFhzLUdwOWd4bnRqcUJUejlnODhOWkJHVnpxbjhzbW15YWdTaFBKQUlYdUdwQzY4SkFuMTg?oc=5",
+      "description": "Building Electrification Explained: Costs, Mandates, and the 2027 Grid Reality    Environment+Energy Leader",
       "image_url": "",
-      "source": "Caixin Global",
-      "category": "Technology & Inventions",
-      "published": "2026-11-27T21:48:55+00:00",
-      "age_hours": 57.3
-    },
-    {
-      "title": "Rakhigarhi human remains sent for advanced scientific study to uncover secrets of Indus-Saraswati Civilization - DD News",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOUgyNDlIdkItQmtIbm11bnh5TVhQckpaU3huVmtUV3VrMGFrTzZPVVl6NGRaX2duVTJHanh5b0kyZmZkY09DWTAybHUyZkNMYWtJemtKLUl4RTl0cW5SUmtxNzMtUkZXbnVzYU9fUXAzWWJ0SW9rT0RqeUJLbzFSZExSMmlYQWp4QjdFb3VlbVIzZUdUT1hNcHJCRkVrRW1tRFgzdDdYd0NKUEdvelppSzdtTDN5ZTAzd25sV0ZIUTJ1OEY0VDBxZlA3LWNQVm1la3c?oc=5",
-      "description": "Rakhigarhi human remains sent for advanced scientific study to uncover secrets of Indus-Saraswati Civilization    DD News",
-      "image_url": "",
-      "source": "DD News",
-      "category": "Archaeology & Anthropology",
-      "published": "2026-11-27T19:06:34+00:00",
-      "age_hours": 60.0
-    },
-    {
-      "title": "Rural development key to a developed India - The Pioneer",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ241Sm9iR0JNTUdSTzRvaUswbjJ0RVdOeXFheFhyWEJnRmpRQ0RZT0JON3FoeklzQjFURDVLazNtSVNoVXItY3g0UUJFWWgzUk1meWNDUVBsa3JUdEZ5UmIxSWtiY1FGYy1GWExTdkFNU1VFYlczQ1BHSEhad2F1c2ZWNzVRMHFEV1JBOGEyNNIBjwFBVV95cUxNZ241Sm9iR0JNTUdSTzRvaUswbjJ0RVdOeXFheFhyWEJnRmpRQ0RZT0JON3FoeklzQjFURDVLazNtSVNoVXItY3g0UUJFWWgzUk1meWNDUVBsa3JUdEZ5UmIxSWtiY1FGYy1GWExTdkFNU1VFYlczQ1BHSEhad2F1c2ZWNzVRMHFEV1JBOGEyNA?oc=5",
-      "description": "Rural development key to a developed India    The Pioneer",
-      "image_url": "",
-      "source": "The Pioneer",
-      "category": "Economics & Statistics",
-      "published": "2026-11-27T19:04:59+00:00",
-      "age_hours": 60.1
-    },
-    {
-      "title": "Economic potential of persons with disabilities - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbER1eDRuSnpfQW02LUVpWF93dnJReU5Zc2Uyd2JTMmFYUEVMZC12R0c5cUZMS1dBdlBpQzZnd1M3S2N6TWhUTWI0b2ZZZWY2Ymtpb2dHZkp5XzR3S1IzT1Jra0FTYnJHalYyT3RBZzROaWxqbDY4bjdaWlZCU1BuMzBoUWhHWkZkdDBJdFNGby1CZkE3?oc=5",
-      "description": "Economic potential of persons with disabilities    The Financial Express",
-      "image_url": "",
-      "source": "The Financial Express",
-      "category": "Economics & Statistics",
-      "published": "2026-11-27T17:49:30+00:00",
-      "age_hours": 61.3
+      "source": "Environment+Energy Leader",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-11-27T15:56:11+00:00",
+      "age_hours": 81.6
     },
     {
       "title": "Mini lab-grown human organs to boost search for new treatments as £20m Cambridge lab opens - GOV.UK",
@@ -280,17 +420,7 @@
       "source": "GOV.UK",
       "category": "Science & Medicine",
       "published": "2026-11-27T15:35:24+00:00",
-      "age_hours": 63.6
-    },
-    {
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5",
-      "description": "China’s Tencent makes AI drug discovery breakthrough with Nature paper    South China Morning Post",
-      "image_url": "",
-      "source": "South China Morning Post",
-      "category": "Science & Medicine",
-      "published": "2026-11-27T12:30:08+00:00",
-      "age_hours": 66.6
+      "age_hours": 81.9
     },
     {
       "title": "Dr. Jitendra Singh Inaugurates BSL-3 Facility at CSIR-CDRI Lucknow; Says India Moving Towards Becoming a Global Hub for Innovative Drug Discovery and Development - www.pib.gov.in",
@@ -300,7 +430,7 @@
       "source": "www.pib.gov.in",
       "category": "Science & Medicine",
       "published": "2026-11-27T11:56:00+00:00",
-      "age_hours": 67.2
+      "age_hours": 85.6
     },
     {
       "title": "In the early 1980s, Ontario volunteer Beverly Kingdon began raising trumpeter swans near North Bay, after - The Times of India",
@@ -310,17 +440,7 @@
       "source": "The Times of India",
       "category": "Wildlife & Conservation",
       "published": "2026-11-27T11:31:00+00:00",
-      "age_hours": 67.6
-    },
-    {
-      "title": "Engineering antibiotics could expand the pool of new drug candidates - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05xdVdTNWFoM1k1VGE1RnE2c0FsYkVNamRtdkhPRWoyd0t5Wk5rMERqYVFsdWRRVjhUTVg1QXhTOTd2c2hfdS00QXlVTWJYVFI1cTVPMDhJcVpxWEY4U0I3Tkc0SnhjcDY1LUpIeENvVGhhTUhiVjcyZTE5NnJyLVVR?oc=5",
-      "description": "Engineering antibiotics could expand the pool of new drug candidates    Medical Xpress",
-      "image_url": "",
-      "source": "Medical Xpress",
-      "category": "Science & Medicine",
-      "published": "2026-11-27T10:00:10+00:00",
-      "age_hours": 69.1
+      "age_hours": 86.0
     },
     {
       "title": "India’s cheetah comeback: From extinction to a growing wild population - DD India",
@@ -330,7 +450,7 @@
       "source": "DD India",
       "category": "Wildlife & Conservation",
       "published": "2026-11-27T08:35:09+00:00",
-      "age_hours": 70.6
+      "age_hours": 88.9
     },
     {
       "title": "The power of innovation to build a healthier future | GUEST COLUMN - Colorado Politics",
@@ -340,17 +460,7 @@
       "source": "Colorado Politics",
       "category": "Science & Medicine",
       "published": "2026-11-27T08:00:00+00:00",
-      "age_hours": 71.1
-    },
-    {
-      "title": "Innovation and technology - North Atlantic Treaty Organization | NATO",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkZkMDQtaW5oWVJfdmNaVnlndXgtMTdrWFRyZ0I4bG0zOG1QY0xiX21RcmFQemF6b2RLekM0NDMwS3NjbTViYXl4M2VzUkNKd2RqZ1MtVEdOeTZPckFKOEQtU1VOWFBQc3E1a2RzRVZURDZZQXNmZlJ6a1VxMDhuNlJnWjQ4WTNoRFZMSVV6WnBXMk9yWGhGMEtB?oc=5",
-      "description": "Innovation and technology    North Atlantic Treaty Organization | NATO",
-      "image_url": "",
-      "source": "North Atlantic Treaty Organization | NATO",
-      "category": "Technology & Inventions",
-      "published": "2026-11-27T08:00:00+00:00",
-      "age_hours": 71.1
+      "age_hours": 89.5
     },
     {
       "title": "Poverty and inequality in India: Key trends and achievements | EY - India - EY",
@@ -360,7 +470,17 @@
       "source": "EY",
       "category": "Economics & Statistics",
       "published": "2026-11-27T07:36:35+00:00",
-      "age_hours": 71.5
+      "age_hours": 89.9
+    },
+    {
+      "title": "Five years after former farmland on England's Isle of Wight was left to recover, wildlife monitors report - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeFdWSFhxLVEwUGlKRHdnRkg1VEN3dmRvSGFhS3NNc2dtR3g1dlJ0ZTRTOG05VjFYWDlaSmFaVFIwWnNSLXdJSjZtTDB3SFR0RG0wWElEU191aXVwY3drWlJqZmN2Mk9Oei1CNU8xanNYSWlIbVVfNHpVaWd1REhrUjBZWlo4cmdFQU5sWkVSeHNyVlYwLUpPekpGUWJzN0ZDdzBSM29Sd3FKTTJkOXZNb0x1dVRGbGVJNWJYSU1Nd0pPZHVLaXlHT3Mwazk4LXQ2cHFrcG83RTNPRzV0TFpNMFNPY19kN0dpRURjb3JtRnRSbkk1N2NXZmVoVDBJRWlIenBHSHJDYUFRQ0Y5Yms5VkR0d9IBmAJBVV95cUxOTTgydlBDQmRRd1ZIV0NFMnE0LVllUjZvR09SeXRfUnhaSXJxX0lJUHdIWHRCNTBvT2NnUDJNQ1hLUS15M3V1TGM2TkhWOHRtVmd6RG1oS2p5b0lPR2VmQktmVWdEeW1DTnljNGlZMGEzdWo0WmpMdFEza2RpQUFlSUdENDNFOVlfVmJCNGVYTzRHNURpNUZ3emxWSDVmN1R1M3F1SjRxdTNpbnZiZDdfSS0wLUFVdzFSQXIwYkFYNHczRWRwbktuNXMxck9BejJYLXJlZDJocG1ObzdMcU5ka1ZqOXVJelA3VVBmMnl2T2hOczA4YlpjQTZWU0FJWWZrUElzTlF3Y25Xbk9nNFFZM0hUR2xTOUVh?oc=5",
+      "description": "Five years after former farmland on England's Isle of Wight was left to recover, wildlife monitors report    The Times of India",
+      "image_url": "",
+      "source": "The Times of India",
+      "category": "Wildlife & Conservation",
+      "published": "2026-11-27T04:31:00+00:00",
+      "age_hours": 93.0
     },
     {
       "title": "Uzbekistan on the Road to 2030: From Strategies to Results - DKNews.kz",
@@ -370,27 +490,7 @@
       "source": "DKNews.kz",
       "category": "Economics & Statistics",
       "published": "2026-11-27T04:05:00+00:00",
-      "age_hours": 75.1
-    },
-    {
-      "title": "Turning discoveries into real-world impact: 2025–2026 UHN Research Report - UHN Foundation",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTFUcVh6cDBTWXRjNmtXTHloMmxBWTFpRWxpQmZOemlsMjVMOV8wYW1tWjR4cE42endXalhlYXlZVF92MDJ5eE5PNDE5X05RLV90YjVrRnc3TzdqNUI2Vk00UDBLOWZObTJOQ0oxZzFkVDAwaGhFa3BRQ3o2X21ocDVrRVE5THVXaEVMY2NERERkM25VZElFVlVmcDdJck9wcGZScUpxTVd6UQ?oc=5",
-      "description": "Turning discoveries into real-world impact: 2025–2026 UHN Research Report    UHN Foundation",
-      "image_url": "",
-      "source": "UHN Foundation",
-      "category": "Science & Medicine",
-      "published": "2026-11-26T20:07:47+00:00",
-      "age_hours": 83.0
-    },
-    {
-      "title": "Novel platform reveals new metabolic targets for cancer treatment - Medical Xpress",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanB4Tk5oSzlPYjl5d0J3V2tBcEN1M0ZsT2ZqTlNCbHZvRUVSdk9EeDQ0ZndLRXd4T3RwaUVLVU9PWXZma0tlLTNraEVWMlp6M0Y0WTI4Tk9UUUVMaVNVT1JYUDcxdUV3UzBoNUZ5dnVFV0tjT2FfcUNuTXdqaHRPdkxmZl96Mm9hSVFydkF5NFo?oc=5",
-      "description": "Novel platform reveals new metabolic targets for cancer treatment    Medical Xpress",
-      "image_url": "",
-      "source": "Medical Xpress",
-      "category": "Science & Medicine",
-      "published": "2026-11-26T19:00:11+00:00",
-      "age_hours": 84.1
+      "age_hours": 93.4
     },
     {
       "title": "Wallis Pond restoration delivers award-winning results - Pembrokeshire County Council",
@@ -400,17 +500,17 @@
       "source": "Pembrokeshire County Council",
       "category": "Wildlife & Conservation",
       "published": "2026-11-26T12:03:57+00:00",
-      "age_hours": 91.1
+      "age_hours": 109.4
     },
     {
-      "title": "Updates on SDG 8 in South Africa: Employment and Economic Growth - The Borgen Project",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iWlJnbkdZNllLS0ZHRU03c29NOXFVVHJyTThaenhvLTJrSEYxVEJFdU1wbkZiNnFWWW93QkxMVFZrSmpkZmJJamNKWjMweGVmQTdqMzBUMVVSTHZp?oc=5",
-      "description": "Updates on SDG 8 in South Africa: Employment and Economic Growth    The Borgen Project",
+      "title": "Technological innovation for the development of clean energy sources. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazQwQWswdk9qdHQ3OHd2TnJWRjYySHhsLUhxUXBtREszTDVoaHFrLXpra0pjczVHN2lHdTYwQVNkeXFPVXJHbEJ4ekpmRkFxRlo3OUhPX3YtcmJnR0hET2JqWDEyMFBsYi1PUS1TZDZFbVNVT1Nva1RhOWtYMktoaUpsU2lTZw?oc=5",
+      "description": "Technological innovation for the development of clean energy sources.    Vietnam.vn",
       "image_url": "",
-      "source": "The Borgen Project",
-      "category": "Economics & Statistics",
-      "published": "2026-11-26T11:00:53+00:00",
-      "age_hours": 92.1
+      "source": "Vietnam.vn",
+      "category": "Technology & Inventions",
+      "published": "2026-11-26T09:46:01+00:00",
+      "age_hours": 111.7
     },
     {
       "title": "Archaeologists Find 2,000-Year-Old Roman ‘Drug Stash’ Hidden Inside a Bone - ZME Science",
@@ -420,7 +520,37 @@
       "source": "ZME Science",
       "category": "Archaeology & Anthropology",
       "published": "2026-11-26T08:31:08+00:00",
-      "age_hours": 94.6
+      "age_hours": 113.0
+    },
+    {
+      "title": "How Singapore lab advances discovery and approval of rare blood disorder therapy - Singapore Economic Development Board (EDB)",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWJIUkU2NmFCQmlxRXlxQkZwRl9GbGF3REZJSm5aWG5OZS1RcHhuUjk0WTB0b21HUTlydXd3elNoc2xKellsazdENVctV3UtTU1BMjVuZ2Uzb2hic181WlVSVXRSZ05za1VpZnN1Sk5pUnFnV0pqQUpkd3RER0EtMUlJNVB4cnhNQURFTjFOR2Y3VjFlSjJJRVpmb0NZcjQyM3NVUmF2bWFQcnhfS0tCZF9qWHdfd1REVW4wN1VBS0JqSkRCU0t2a253?oc=5",
+      "description": "How Singapore lab advances discovery and approval of rare blood disorder therapy    Singapore Economic Development Board (EDB)",
+      "image_url": "",
+      "source": "Singapore Economic Development Board (EDB)",
+      "category": "Science & Medicine",
+      "published": "2026-11-26T08:00:00+00:00",
+      "age_hours": 113.5
+    },
+    {
+      "title": "Special Issue Examines Innovation Ecosystems Driving Economic Development - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVVBb2V2YjJiNFJ4Ui1RdzZqbHZZRjJqU3hBWFVZVENpMFB5N0NNSnVNYUZRZ1lkb2pmYm9ZNHBLbVNwN25hanBHYkV1WDFKWjVtTVg5M2JBNDRjRnZpNWNtMUpGWVh5dzREWTVFRTBieHRpQlk5YWkzLVUyOUxSMkh4VDl4LTFrZElmamc5Rm82THZ2MXluT3M2Z2tpRms?oc=5",
+      "description": "Special Issue Examines Innovation Ecosystems Driving Economic Development    Bioengineer.org",
+      "image_url": "",
+      "source": "Bioengineer.org",
+      "category": "Technology & Inventions",
+      "published": "2026-11-26T07:59:45+00:00",
+      "age_hours": 113.5
+    },
+    {
+      "title": "BAAJA's promise of good government reforms to environmental reviews undercut by its other changes to NEPA - Clean Air Task Force",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjdTeHBGY1Z5NTljWXQwSzhYSDhxbHNKNy1ZRVZBc0xXT3IyeU8yX01LSUlBZzNMUTltQ3FleEdxeVE0eElpeVFSSm0wUzFpTXNaSXNxQkk5MDh4MjRxVGJlWVFpbHlXOXBYcF9SNGFMRGVIMlU3dGRsXzNpaFpVTmRXRnc5TnZ2Z1RmQl9PTmEzV0ZOUlNDcVQzZEVoTVlCRVEwa0RDSERxR1JzU19KWFJEd1o?oc=5",
+      "description": "BAAJA's promise of good government reforms to environmental reviews undercut by its other changes to NEPA    Clean Air Task Force",
+      "image_url": "",
+      "source": "Clean Air Task Force",
+      "category": "Politics & Public Policy",
+      "published": "2026-11-26T05:53:44+00:00",
+      "age_hours": 115.6
     },
     {
       "title": "The Return of the Spotted Sprint - www.pib.gov.in",
@@ -430,7 +560,7 @@
       "source": "www.pib.gov.in",
       "category": "Wildlife & Conservation",
       "published": "2026-11-26T05:44:00+00:00",
-      "age_hours": 97.4
+      "age_hours": 115.8
     },
     {
       "title": "A democratic path of development: India’s poverty reduction story - Herald.co.zw",
@@ -440,27 +570,7 @@
       "source": "Herald.co.zw",
       "category": "Economics & Statistics",
       "published": "2026-11-25T22:02:39+00:00",
-      "age_hours": 105.1
-    },
-    {
-      "title": "Brain’s myelin ‘brake’ may hold clues to mental health disorders: Newsroom - UT Southwestern",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWm1fMEVDd2g3RDlfZ2prWUxCQ2YwYUhXNGt0VFpyMXpjaU1Lb2NVX0R4YzdzaHV1Nk1ReXo4SkF2RVRGamNxb0ktU1gyNDlrdnVCM2UtN2h3NWpQWWpkVTNGTWtLbFNKUVV2bkF0WGpOYjVIRzlvTjh2YnBzSkpiMklybHpBT1J4aDhrcUpIZUFrdUFfcmRFM3VYOUk0SDhtN3EyX3VxVno?oc=5",
-      "description": "Brain’s myelin ‘brake’ may hold clues to mental health disorders: Newsroom    UT Southwestern",
-      "image_url": "",
-      "source": "UT Southwestern",
-      "category": "Science & Medicine",
-      "published": "2026-11-25T19:38:43+00:00",
-      "age_hours": 107.5
-    },
-    {
-      "title": "President calls for sustainable livestock sector - Banglanews24",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUcGZ4cDhQN3h3dGFCeDh5QVI3aDd0M2lyd0lPbElZajJDRXJlZllKQ0xxRE9nNDVPTlpVMmQzaklwS1JYa1VYOFVhWHB1TzNidi12b0hTUFZkRHFtOXpFSldHb3lhTlpJTlVB?oc=5",
-      "description": "President calls for sustainable livestock sector    Banglanews24",
-      "image_url": "",
-      "source": "Banglanews24",
-      "category": "Economics & Statistics",
-      "published": "2026-11-25T18:40:31+00:00",
-      "age_hours": 108.5
+      "age_hours": 123.4
     },
     {
       "title": "Mikhail Mishustin presents Government awards in science and technology and the Andrei Kolmogorov Award in mathematics - Правительство России официальный сайт",
@@ -470,7 +580,7 @@
       "source": "Правительство России официальный сайт",
       "category": "Technology & Inventions",
       "published": "2026-11-25T18:25:20+00:00",
-      "age_hours": 108.7
+      "age_hours": 127.1
     },
     {
       "title": "Development partners warn gender-based violence threatens Bangladesh's progress - Banglanews24",
@@ -480,17 +590,7 @@
       "source": "Banglanews24",
       "category": "Economics & Statistics",
       "published": "2026-11-25T15:58:32+00:00",
-      "age_hours": 111.2
-    },
-    {
-      "title": "2026 WWF EFN Grant Recipients - World Wildlife Fund",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWlBEUy0wTEsyYzJ1WVhFcGh2RlF6aFlXODQ4VmxZNm4xdlRfbTFwMVR6TTNmSm4wNl9PeTlaQzZXcXplcjR1b2EyNXJvcTlVLUhacFQ3S2ZrVXRVTlVpMzdGYTRrb3dodUwxazZCRXRQMWNnSzBtTGtHVl9TY3hraUwwSnVCb3FBTU5rdVJmNV84Q19PeGpVcnJaRGtEaHhlNGNHTGtxQ2hmc2pubGZYeTJWeUs0SWRVMi1sM2h5UVlOVkdJWG9zV2JUcEpxZGUyNmF6MHI4S1RNRWdvODVBNVo2WkhYSlU2VlFaVDlVUQ?oc=5",
-      "description": "2026 WWF EFN Grant Recipients    World Wildlife Fund",
-      "image_url": "",
-      "source": "World Wildlife Fund",
-      "category": "Wildlife & Conservation",
-      "published": "2026-11-25T14:54:59+00:00",
-      "age_hours": 112.2
+      "age_hours": 129.5
     },
     {
       "title": "Large stone foundations found in Alexandria’s ancient royal quarter may mark a Ptolemaic royal tomb - Archaeology News Online Magazine",
@@ -500,107 +600,7 @@
       "source": "Archaeology News Online Magazine",
       "category": "Archaeology & Anthropology",
       "published": "2026-11-25T14:09:17+00:00",
-      "age_hours": 113.0
-    },
-    {
-      "title": "India’s Bio-Economy Set to Reach 300 million Dollars by 2030; Dr. Jitendra Singh Urges Industry to Seize Opportunities in Next Biotechnology Revolution - www.pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xWXBjWk5pLWo1ZTBqVEtuQlkxbW5xb0Y3djZtdzZwWENxY2JzcENBNnA2aU9tbUpVT05lbTNlM2tpRkYxSkk2TXBNRUJzRVRTeEZyVnQwNE9RLWQyUHA1ZXhULWRFNFZoNGFJTkVMUzNWRVhUOHYxSkFJMA?oc=5",
-      "description": "India’s Bio-Economy Set to Reach 300 million Dollars by 2030; Dr. Jitendra Singh Urges Industry to Seize Opportunities in Next Biotechnology Revolution    www.pib.gov.in",
-      "image_url": "",
-      "source": "www.pib.gov.in",
-      "category": "Science & Medicine",
-      "published": "2026-11-25T09:58:00+00:00",
-      "age_hours": 117.2
-    },
-    {
-      "title": "Wildlife Conservation in India - Drishti IAS",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHBZbHJsejNmMktlQXY5c09TRkFyeGppNk1qd292VzE3MGRRamhaQUg0MGk4S3J0TTJEbVBQQjFLeFd0N3h0WF90TzFFLXI5WU0tZUhaYnV3TDdTS284M3lWT1dUSWlUMUVqamd2dlV0U1VyOEwyc1Z6QmJHV25WSFlFNTNjNU1QV1Bod0RKM3BteWhodHRzcg?oc=5",
-      "description": "Wildlife Conservation in India    Drishti IAS",
-      "image_url": "",
-      "source": "Drishti IAS",
-      "category": "Wildlife & Conservation",
-      "published": "2026-11-25T09:36:59+00:00",
-      "age_hours": 117.5
-    },
-    {
-      "title": "TNBC News: Research Advances in Triple-Negative Breast Cancer - Breast Cancer.org",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzk5S1gzNkhUT2NhLWVndFIwTGlIMjB0Y18wUmp3QXJ4NmFabjhsYWZyNDZ2dHQ5Uk1nVU8xTzc1VlNab2lwWng4cE0ycnN0ZE93N1J0THpjTjFyOEpzOG1PTVhqQVhHLXprTEtkVlBOZmpOWThNRC1nbnJKR2dxZXNsSQ?oc=5",
-      "description": "TNBC News: Research Advances in Triple-Negative Breast Cancer    Breast Cancer.org",
-      "image_url": "",
-      "source": "Breast Cancer.org",
-      "category": "Science & Medicine",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "How Singapore lab advances discovery and approval of rare blood disorder therapy - Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWJIUkU2NmFCQmlxRXlxQkZwRl9GbGF3REZJSm5aWG5OZS1RcHhuUjk0WTB0b21HUTlydXd3elNoc2xKellsazdENVctV3UtTU1BMjVuZ2Uzb2hic181WlVSVXRSZ05za1VpZnN1Sk5pUnFnV0pqQUpkd3RER0EtMUlJNVB4cnhNQURFTjFOR2Y3VjFlSjJJRVpmb0NZcjQyM3NVUmF2bWFQcnhfS0tCZF9qWHdfd1REVW4wN1VBS0JqSkRCU0t2a253?oc=5",
-      "description": "How Singapore lab advances discovery and approval of rare blood disorder therapy    Singapore Economic Development Board (EDB)",
-      "image_url": "",
-      "source": "Singapore Economic Development Board (EDB)",
-      "category": "Science & Medicine",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "Lilly invests SGD $42M in new Digital Health Hub in Singapore - Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWtQcTNYNUgwejFSaGtBcU8zV3VyV3lmQUtLRm82eFA4QmZMa3RPbl9iWjZGcUEwb1Z5ekFTaXlfN1Q2UDB5UjI3Z1RESjlJSkY5My1oMDhHdGNWMEVoR3V5WUNWbnJkNi1Ia3pvWDU5UzBkVi1fWnRjcmhxaE9TSEFMcUtzNlBNNnlydVBmLTlkUlZ1bmd0UlYybnc1MlpQLWlNbUFpMA?oc=5",
-      "description": "Lilly invests SGD $42M in new Digital Health Hub in Singapore    Singapore Economic Development Board (EDB)",
-      "image_url": "",
-      "source": "Singapore Economic Development Board (EDB)",
-      "category": "Science & Medicine",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "Sir Flinders Petrie | British Archaeologist & Pioneer of Egyptology - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kM2dKRnFqd1hNUllUazRVZkxtQTRBNktLR0xtSk1MOWlFRFFnUFdNODBGTzNUcXlxaDNKeW5MY09lWV81M3hNWUE4N0psbjZqazFQMlpaQmp3cDNNSGRJYTh3?oc=5",
-      "description": "Sir Flinders Petrie | British Archaeologist & Pioneer of Egyptology    Britannica",
-      "image_url": "",
-      "source": "Britannica",
-      "category": "Archaeology & Anthropology",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "Statement on the Cabinet meeting of Wednesday, 25 November 2026 - South African Government News Agency",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3FjSGZUb0xhamo0QUFZV3lXejBocm9WUEc5V3J2ZnY5UjdVYS11UGQycjhicmdwVmQwbldHejhOWXVDemFnRzE4b21EZmdFZGJzMW5sNGUtWHg2YXo4dnBNcGFGSTRoMlo2c2tLWC1TZlR3M3Y2RTZnTWMyUFZTT0I5R3Vhblc2NVlSRlV1NU1MOGpPLXc?oc=5",
-      "description": "Statement on the Cabinet meeting of Wednesday, 25 November 2026    South African Government News Agency",
-      "image_url": "",
-      "source": "South African Government News Agency",
-      "category": "Economics & Statistics",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "History of Technology Timeline | Evolution, Digital, Medical, Information, Education, & Communication - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWVFQTDhOMGpnSVlDZnVCRkdUYjVnYXc1UFFBbHpsaEtHUWEtME94Z0VwaUg0aDJkckxUWHh0bW04SC1tUG9KMV8zNjZPZDFzR05kbGNCTHBIUnJMV1hkZDdONDg0QTkwdkZZV0xEZU4?oc=5",
-      "description": "History of Technology Timeline | Evolution, Digital, Medical, Information, Education, & Communication    Britannica",
-      "image_url": "",
-      "source": "Britannica",
-      "category": "Technology & Inventions",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "10 Inventions That Changed Your World - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84UG56ZGljZE1XaS1NNzBMSWJMZEpUc0xIOThmN3FEWTRqMUxkUW5UalJsUVhRckFZQXl6c3F1c3hRbzFqWVlILTYyS2Q2Q3ZvbjVnNHZpTGM3ZnhlRlBxTjRFaWg3VWJ5Qmk5ZlJSUmZydzFYWjBkVA?oc=5",
-      "description": "10 Inventions That Changed Your World    Britannica",
-      "image_url": "",
-      "source": "Britannica",
-      "category": "Technology & Inventions",
-      "published": "2026-11-25T08:00:00+00:00",
-      "age_hours": 119.1
-    },
-    {
-      "title": "Huawei Advances Innovation and Openness at 7th Innovation and IP Forum - The Fast Mode",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkxJNXhweExSM3F3Ukc4N0tETUMyUWJSZGN3aE9sZ0JPMjRwZ1RZQzJYdXdSMXJYZmg4dE9WdlFtdHQ2d0JreWgwS2xNaFFWRlBjV1NnTF9iSmtWUmNKdkgxWXlBeG9pdGVUeTdZWndsVkJEUFVJZGNoT256eE9MUHI5SURLVlk0YkI1WmFLLXhma0tTandaUVRWdDJiRnk1NVk0bTQ2bGhFVGJSeXBYNEZCbVVsZzZ1WmZlamJySjlNNEE?oc=5",
-      "description": "Huawei Advances Innovation and Openness at 7th Innovation and IP Forum    The Fast Mode",
-      "image_url": "",
-      "source": "The Fast Mode",
-      "category": "Technology & Inventions",
-      "published": "2026-11-25T07:37:45+00:00",
-      "age_hours": 119.5
+      "age_hours": 131.3
     }
   ]
 }
