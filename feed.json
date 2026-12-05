@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-05T06:50:17.029964+00:00",
+  "updated": "2026-12-05T20:05:33.312432+00:00",
   "count": 60,
   "articles": [
+    {
+      "title": "Qatar’s WISH8 charts a new global agenda for healthier lives - Times Kuwait",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd01OcGxYXzBKUm9uNFFVUnVPZ2RmTDRfd2lYa0NER3JhYWNSN2UtVWM3U0lobkRlS3paN2pCQVVvazhwYUU3NjBxUVRzUkZfR0dRSTYzZHZUbjA3UG9WVFVtUVd1cmZ3OWZLaVBXMkJZNnduMTJZcjgyRXZHbjN4NVRjdlpwMWRVS2QwQw?oc=5",
+      "description": "Qatar’s WISH8 charts a new global agenda for healthier lives    Times Kuwait",
+      "image_url": "",
+      "source": "Times Kuwait",
+      "category": "Science & Medicine",
+      "published": "2026-12-05T14:19:53+00:00",
+      "age_hours": 5.8
+    },
+    {
+      "title": "Five scientific breakthroughs Maldivians cannot wait to get their hands on - SunOnline International",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpU1hSOVBYQ1NkbTh6M1RWOVh5SkJIUzZjdlphUHVFWTMwQ21wMmdNV0NQR042MHczTF9LcDJ0dTdYN2s?oc=5",
+      "description": "Five scientific breakthroughs Maldivians cannot wait to get their hands on    SunOnline International",
+      "image_url": "",
+      "source": "SunOnline International",
+      "category": "Science & Medicine",
+      "published": "2026-12-05T13:51:08+00:00",
+      "age_hours": 6.2
+    },
+    {
+      "title": "Your Advocacy in Action: The Road to Increased Federal Research Funding - Pancreatic Cancer Action Network",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWXhGNzdpUE85NkRhZUR5ZTV2WkZsRXhNQnl3QlB2ektvV043Qzk2YUVfbldGbWZoYm5zZEkyOWVSLUl2eUNiUDFKVHZuWG1kWXBwZXg1djQ1WFc3a0RvT241VkV3Qmx2LWg4WThoYlZrdWEydTU4NG5lSFJTeTgtS3kxYUhOakdMY29kU1JoTHdjQXdaekZ3RWhrSQ?oc=5",
+      "description": "Your Advocacy in Action: The Road to Increased Federal Research Funding    Pancreatic Cancer Action Network",
+      "image_url": "",
+      "source": "Pancreatic Cancer Action Network",
+      "category": "Science & Medicine",
+      "published": "2026-12-05T10:18:27+00:00",
+      "age_hours": 9.8
+    },
+    {
+      "title": "Technology transforms chicken eggshells into a source of organic calcium: A breakthrough from a Vietnamese invention. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObS1IMDJQUkYtYWZpZTZ5Zl9veHlYUjNSOXdlNU5PcjExRWFqZzRiazFHU05FMzNuNmZoWldheWQzQW9RNENGYl83UHE5TVdLQmRCWjVmQjlJZEZPS2tZdDFUQm5TNHVUR0p4elVqM0VNcXVFYmd4UWNGSkw0X1FyRURnaXZpZjZXQllqbE1FeVZhUFZmMFNMLVlfanFWcUdxNWpaOE9jUQ?oc=5",
+      "description": "Technology transforms chicken eggshells into a source of organic calcium: A breakthrough from a Vietnamese invention.    Vietnam.vn",
+      "image_url": "",
+      "source": "Vietnam.vn",
+      "category": "Technology & Inventions",
+      "published": "2026-12-05T09:36:14+00:00",
+      "age_hours": 10.5
+    },
+    {
+      "title": "The Next Generation of Physicians and the Future of Global Medicine - South Florida Reporter",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGdua1hpZXl0ZC1jY2FYM3ZIajI3M3pNX1ZjeTZ1Y21Kc3N2T3ZEMmtIUFc2b3lHM0c5RHFzZXdEUVNjQzAtdjJ6RE9vc3VJelA3cmNmbUZtOUIxS19mZzNES1ZXa1EtbnM4ZTVGSlY1TnJKclE4Z1Q3aURMTFh3UXo3VzZ6TGFlTzExc2RDc3prVnlsMnhTVTFTbjRsX2NwSnRV?oc=5",
+      "description": "The Next Generation of Physicians and the Future of Global Medicine    South Florida Reporter",
+      "image_url": "",
+      "source": "South Florida Reporter",
+      "category": "Science & Medicine",
+      "published": "2026-12-05T06:04:47+00:00",
+      "age_hours": 14.0
+    },
+    {
+      "title": "A surprising archaeological discovery in Peru: ancient funerary statues unearthed during gas pipeline work in Lima - صوت الإمارات",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNUk2eWhLRkNiQWlkNUxZOGlIeGNEdXhHU2YwS2RrSHFZbzJVMEdlZGNsZWRFVUJUWjdvTFdFRXhDbnBoajJWNjFxSHhJNW8wSUpJdjhVbkptamlWZU0zdkdPR2hfTTd3ZzhjT21GMDV0dlU2SURjYWJhWW5VT2QyeWJGN0RIM1RzMUlYRDNtZ2pLdGNtc3pmTEd2VVlnWm5CQ1JadS1icXQwY2hXN2loMG83eUZ2OTIyUFFZLWVpcDBuTlJsMUhSSGF0T0NMcFpLOXJINTRNTUlOcDJ1Z09peHgtYWxiV3JHUWQwMXlJN0Nic0tybUlHTXktcEFBbk0?oc=5",
+      "description": "A surprising archaeological discovery in Peru: ancient funerary statues unearthed during gas pipeline work in Lima    صوت الإمارات",
+      "image_url": "",
+      "source": "صوت الإمارات",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-05T05:52:59+00:00",
+      "age_hours": 14.2
+    },
+    {
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year” - Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RM05WZWRWdnQxQWc5eHFSR2dWVmRIczdheE5sUERhVWFkdU44bzdIaTVLNE01bjlPdXltNGFBRTRxNjhQVXJsSUt4Q0hWdkVxa3VxTElIY09ZWXFGMGc1VDRmVUN6U1NfT2dqTG80Zw?oc=5",
+      "description": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”    Science Daily",
+      "image_url": "",
+      "source": "Science Daily",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-05T05:22:10+00:00",
+      "age_hours": 14.7
+    },
     {
       "title": "Wooleen Station Becomes Sanctuary: AWC acquires 128,900-hectare property; aims to protect more than 5% by 2035 - inkl",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRzhMVlc0U2VyWWluS2FOR3NoVm01QXc2dllfZE1fTHd2TTdvTDM2ZmhZTXd5UHJ2R3BUVDVPVGFTWXVrR0NyZWRIUFhmSjd0Y29FRHNON1IwR0QyVkkxTUh4RThoOWVkblB0S084VGlsWkEtdjVYaVRmZUNZUi1UcGctakhGb2Y2SjRKenluQWktVVFROFpJTVNzNk9rRE9SZjZmdHhKZFVDWDlJVUd5ei1DeHRiSkl6bDdaQ3V1WjVwcDBwbVpHRlRvZWk3UQ?oc=5",
@@ -10,7 +80,17 @@
       "source": "inkl",
       "category": "Wildlife & Conservation",
       "published": "2026-12-05T04:45:19+00:00",
-      "age_hours": 2.1
+      "age_hours": 15.3
+    },
+    {
+      "title": "8 Ancient Human Discoveries That Completely Changed Anthropology - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYjd1Q3V3RTgzTkNEVjVUaC14Wmt4OWl0TVRWWmtiOHZLUy1hODJQS1dIYy0wSnRTc2QwS3ZfVld1bk9EUmNJWlR5X1dUMGh4aGtlYzdaeU9ZM2Q4UHVsR2ZGUE5lLS01dTYzQndhVFdyVjNZbnhITHl2WnMyV1hBcTg1cHJndEpJaXpscUItOFdBQ2hhMmE5YzJQeWw3QUQtakRiMUtPMGtOS0lfUXZ6U2hiQmdFdV9GVUx0WUVKUEE1c2s?oc=5",
+      "description": "8 Ancient Human Discoveries That Completely Changed Anthropology    NewsBreak: Local News & Alerts",
+      "image_url": "",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-05T02:04:54+00:00",
+      "age_hours": 18.0
     },
     {
       "title": "From Hope to Breakthrough: How a Charlotte Family and Atrium Health Research Led to First-of-Its-Kind Treatment - Atrium Health",
@@ -19,8 +99,8 @@
       "image_url": "",
       "source": "Atrium Health",
       "category": "Science & Medicine",
-      "published": "2026-12-04T22:38:45+00:00",
-      "age_hours": 8.2
+      "published": "2026-12-04T22:40:44+00:00",
+      "age_hours": 21.4
     },
     {
       "title": "California deepens its climate cooperation with Mexico through two new partnerships - California State Portal | CA.gov",
@@ -30,7 +110,47 @@
       "source": "California State Portal | CA.gov",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-04T22:36:08+00:00",
-      "age_hours": 8.2
+      "age_hours": 21.5
+    },
+    {
+      "title": "Maya discoveries in Guatemala shed light on royal burials and ancient ties to central Mexico - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUZUOTdMZTJSRXlON2RjdTVkSy1ZanJCZnlGQ2lsdXIweTl4c0Z4V1NYYmZadkwxcW5uUk45al9hYXFIcExOcnJZeGFlUlBtMDE0Wm9MOERhXzZCajBoay0yZ1JrS2JSYmFfT3pkSnZua0tHeHc3Wk5WSTNKSGFqbGZZcTd5NllKSjBYYTVaUmsxcHNSNTRr0gGXAUFVX3lxTE1HTXpzak5oUzRxYXBTNnZoZlF6cW41MnJCZ2FDdGhiT01rVU14NHFsR041d0hpY1kxNTVwMFBNVW5FUzdDbm04cGh3LTZSTlpLZzZoTkllUy1xRURDM1BOWG5WQkpELVRiV05fOFBqSV9aczltMlpDNGtNdnFYR2pEdk1CZk15Q1pfUk1lMVNyMDU3cmtpSWc?oc=5",
+      "description": "Maya discoveries in Guatemala shed light on royal burials and ancient ties to central Mexico    DW.com",
+      "image_url": "",
+      "source": "DW.com",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-04T20:54:22+00:00",
+      "age_hours": 23.2
+    },
+    {
+      "title": "How Asia Pacific innovation is reshaping global oncology ASCO Breakthrough Program Committee Chair on bridging the gap between laboratory discovery, clinical trial design, and patient care - The Cancer Letter",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFIzc2xrTWEzNnlWQzVzVXRyaFlFUDQ5OHEwcjNPQjhMTFZtQnZxY0dTT3JkMElvOEY4TWJsRHd5eTJUVndIQ3JwUlhfRGR1QmVoQ2RRaTBKY1VhZTI2ZDFyaG4?oc=5",
+      "description": "How Asia Pacific innovation is reshaping global oncology ASCO Breakthrough Program Committee Chair on bridging the gap between laboratory discovery, clinical trial design, and patient care    The Cancer Letter",
+      "image_url": "",
+      "source": "The Cancer Letter",
+      "category": "Science & Medicine",
+      "published": "2026-12-04T20:28:25+00:00",
+      "age_hours": 23.6
+    },
+    {
+      "title": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNng1V19HaEFRYTFvcUlRaTZpR0xoSklXajVBWG9qcnRNZmNEbk5jc0dLdmJtR2k2S0pwN05MaTVYRnF5UXFPeWEwY18wR1BaYXJTUEZ4bTRndTl2TXJ3YjZ5WTNTcVJFNWxvR3dqLVZzVDZqRzVyU3hFQ04yMktZcWtSOXRTbnJHODV5SmgwTDQ5Rnk2djRTQU9GQmhXaUlnU1JWS093SjV4YTZ5WFVZQnZtdnlHNDF0aDNlczlvdXA1aXhreHZpUF91THROa0g2eG1fY3d4a0o3TFhMeWc1dUVwR1U3ZXVNVWJId1FXdTVpS3BfTlFCZGlKUjA0VGNO?oc=5",
+      "description": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus    PR Newswire",
+      "image_url": "",
+      "source": "PR Newswire",
+      "category": "Science & Medicine",
+      "published": "2026-12-04T19:36:00+00:00",
+      "age_hours": 24.5
+    },
+    {
+      "title": "IU, Roche Diagnostics and IU Health establish framework for diagnostic research and innovation - WBIW",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVFoTmdsXzJjM2ozUFFmc0phUUJtRUItWV9XcjBTOG54N2o2SnpKZmdPVTYwcGVTYWtLOUNudXZ5eFVMSlRDMUNKaWY0LXFiS2pKb3ZJZ19GRmNnVWRBaTFOTjdLQks4ZjhYVU1NTmtHSVI3YU9jeTc4cTByMUxueU1xd1dUUmVKSnQzZGRVX2lyUHNOSFR5YVZiR19LclljTF9IdVNvekZVeHRhS0VmeU5LX05VUDlLZG5HTXd6WWFMOFVR?oc=5",
+      "description": "IU, Roche Diagnostics and IU Health establish framework for diagnostic research and innovation    WBIW",
+      "image_url": "",
+      "source": "WBIW",
+      "category": "Science & Medicine",
+      "published": "2026-12-04T18:21:18+00:00",
+      "age_hours": 25.7
     },
     {
       "title": "NIH Plans to Require Public Sharing of Research Findings Before Journal Publication - Oncodaily",
@@ -40,7 +160,7 @@
       "source": "Oncodaily",
       "category": "Science & Medicine",
       "published": "2026-12-04T17:08:26+00:00",
-      "age_hours": 13.7
+      "age_hours": 27.0
     },
     {
       "title": "Nature recovery needs urban biodiversity management - New Scientist",
@@ -50,7 +170,7 @@
       "source": "New Scientist",
       "category": "Wildlife & Conservation",
       "published": "2026-12-04T16:41:53+00:00",
-      "age_hours": 14.1
+      "age_hours": 27.4
     },
     {
       "title": "India lifts nearly 50 crore people out of poverty between 2011 and 2023, shows the World Bank data - Organiser",
@@ -60,7 +180,17 @@
       "source": "Organiser",
       "category": "Economics & Statistics",
       "published": "2026-12-04T16:35:17+00:00",
-      "age_hours": 14.2
+      "age_hours": 27.5
+    },
+    {
+      "title": "China Investment Ban Could Hinder Cancer Research - RealClearPolicy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUMtZzJlNkFkTENESFduVFFMVVQ5SEkzTFdNOThJVTJJRzBfTFRCaXBmSmNCWHFQVWIwaTJ0UmN2OS1PWnN1bk02dVRUTWxBd19XWkw2MWc0U0FqbDlYc2lrQmlMeGlvdFl0ZzhSS2ZvUm1YZldzSnREczVvcnpwaUplUlljSndWYng2U3FzTHlrZmNIX0dVQ1BaUjg5d3VDd3dubjFQMGM?oc=5",
+      "description": "China Investment Ban Could Hinder Cancer Research    RealClearPolicy",
+      "image_url": "",
+      "source": "RealClearPolicy",
+      "category": "Science & Medicine",
+      "published": "2026-12-04T16:02:13+00:00",
+      "age_hours": 28.1
     },
     {
       "title": "A common osteoporosis drug blocked spinal damage in a surprising new study - Medical Dialogues",
@@ -70,17 +200,7 @@
       "source": "Medical Dialogues",
       "category": "Science & Medicine",
       "published": "2026-12-04T15:30:15+00:00",
-      "age_hours": 15.3
-    },
-    {
-      "title": "Maryland, Virginia Life Sciences News: BWXT’s Up to $800M Sale, HJF’s $9M Award & More - BioBuzz",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVh1dWZzclo4WXJxVmpYYXBPU2p4RXJRWFB0cDZQNlJhdnE0YjN3TXhSWVlrdU5OUGlZTWVLTURRQlFHQjRaTGlxYUJBcFlxN1VMbDBTSF81cWxqTGtPSTZkcHlFdTJ5QnpJc1hQZm4zeWl0Y1duMmtpRHQtc3lFX0dIMVoxNGJNbGVuNWJTckNBQQ?oc=5",
-      "description": "Maryland, Virginia Life Sciences News: BWXT’s Up to $800M Sale, HJF’s $9M Award & More    BioBuzz",
-      "image_url": "",
-      "source": "BioBuzz",
-      "category": "Science & Medicine",
-      "published": "2026-12-04T12:58:19+00:00",
-      "age_hours": 17.9
+      "age_hours": 28.6
     },
     {
       "title": "From discovery to impact: Philanthropy’s growing push to advance neuroscience for society - Nonprofit Quarterly",
@@ -90,7 +210,7 @@
       "source": "Nonprofit Quarterly",
       "category": "Science & Medicine",
       "published": "2026-12-04T10:51:54+00:00",
-      "age_hours": 20.0
+      "age_hours": 33.2
     },
     {
       "title": "Region 8 poverty incidence drops to 18.2% in 2025 By Sarwell Meniano TACLOBAN CITY – Poverty incidence in Eastern Visayas declined to 18.2 percent in 2025 from 27.3 percent in 2023, translating to around 486,900 fewer people living below the poverty t - Facebook",
@@ -100,7 +220,7 @@
       "source": "Facebook",
       "category": "Economics & Statistics",
       "published": "2026-12-04T09:35:03+00:00",
-      "age_hours": 21.3
+      "age_hours": 34.5
     },
     {
       "title": "Can Bangladesh bring lost Hargila back? - Bangladesh Sangbad Sangstha (BSS)",
@@ -110,7 +230,7 @@
       "source": "Bangladesh Sangbad Sangstha (BSS)",
       "category": "Wildlife & Conservation",
       "published": "2026-12-04T07:01:06+00:00",
-      "age_hours": 23.8
+      "age_hours": 37.1
     },
     {
       "title": "After spending decades at the San Diego Zoo, a giant tortoise named Diego was sent to the Galápagos for a - The Times of India",
@@ -120,7 +240,7 @@
       "source": "The Times of India",
       "category": "Wildlife & Conservation",
       "published": "2026-12-04T06:21:00+00:00",
-      "age_hours": 24.5
+      "age_hours": 37.7
     },
     {
       "title": "International Cheetah Day 2026, Cheetah Conservation in India - Vajiram & Ravi",
@@ -130,7 +250,7 @@
       "source": "Vajiram & Ravi",
       "category": "Wildlife & Conservation",
       "published": "2026-12-04T05:55:27+00:00",
-      "age_hours": 24.9
+      "age_hours": 38.2
     },
     {
       "title": "Amazon CTO sees AI agents, brain-inspired computers and new medical breakthroughs reshaping technology - Capital FM Africa",
@@ -140,7 +260,7 @@
       "source": "Capital FM Africa",
       "category": "Science & Medicine",
       "published": "2026-12-04T05:32:06+00:00",
-      "age_hours": 25.3
+      "age_hours": 38.6
     },
     {
       "title": "HIE Initiative Offers Tools to Move Medical Research from Bench to Bedside - University of Colorado Anschutz",
@@ -150,7 +270,7 @@
       "source": "University of Colorado Anschutz",
       "category": "Science & Medicine",
       "published": "2026-12-04T04:59:55+00:00",
-      "age_hours": 25.8
+      "age_hours": 39.1
     },
     {
       "title": "Synchronizing policies to create momentum for disadvantaged regions. - Vietnam.vn",
@@ -160,17 +280,7 @@
       "source": "Vietnam.vn",
       "category": "Economics & Statistics",
       "published": "2026-12-04T04:03:49+00:00",
-      "age_hours": 26.8
-    },
-    {
-      "title": "2026 EFN grant recipients announced - World Wildlife Fund",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRkRtaUNmZTdrTUtnaG1tbDkwVHl0VGs4OWt5MHltd0d4N1VRNnJhRFZNSTFseWo1YmZSNmpIdzhOMnB6N015TmNpN0piMUphVWk3aWpPVlZUUmJPRjNkMnBCT2JHSTNRbFhJYng1RnpkVTk1M3ZsT0ZjSXBuS0hYaGU2V3ZSZkFiX1RJelQ4TjBiajd3alpnMmJOaGtMU29iZkNrVkJsamJkMUREcUU4SkNuZy1qdUU2c3RsM0JraUVka2lBRE9FUDdtZUF3M3pEM2Q3WlVhOUpjX3JVRlhvTlhoRWZ1T0pNMTItRURYSE9DSFdOTzUwWFRMSlZINkpreEJNZUV2OGZhWFA0aVBtbUFFWC1PUQ?oc=5",
-      "description": "2026 EFN grant recipients announced    World Wildlife Fund",
-      "image_url": "",
-      "source": "World Wildlife Fund",
-      "category": "Wildlife & Conservation",
-      "published": "2026-12-04T03:24:10+00:00",
-      "age_hours": 27.4
+      "age_hours": 40.0
     },
     {
       "title": "Digitizing data on poor households improves management efficiency. - Vietnam.vn",
@@ -180,7 +290,7 @@
       "source": "Vietnam.vn",
       "category": "Economics & Statistics",
       "published": "2026-12-04T03:17:36+00:00",
-      "age_hours": 27.5
+      "age_hours": 40.8
     },
     {
       "title": "Healey-Driscoll Administration Awards Nearly $900,000 to Protect Wildlife, Restore Habitats, and Connect Communities with Nature - Mass.gov",
@@ -190,7 +300,7 @@
       "source": "Mass.gov",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-04T02:16:04+00:00",
-      "age_hours": 28.6
+      "age_hours": 41.8
     },
     {
       "title": "Zeldin at Newsmax Policy Summit: Reform Clean Air Act After Permitting Win - Newsmax",
@@ -200,7 +310,7 @@
       "source": "Newsmax",
       "category": "Politics & Public Policy",
       "published": "2026-12-04T02:15:00+00:00",
-      "age_hours": 28.6
+      "age_hours": 41.8
     },
     {
       "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again - The White House (.gov)",
@@ -210,7 +320,7 @@
       "source": "The White House (.gov)",
       "category": "Politics & Public Policy",
       "published": "2026-12-04T01:39:15+00:00",
-      "age_hours": 29.2
+      "age_hours": 42.4
     },
     {
       "title": "Haining Farm Creates Sanctuary for Threatened Wildlife in Victoria - Mirage News",
@@ -220,17 +330,7 @@
       "source": "Mirage News",
       "category": "Wildlife & Conservation",
       "published": "2026-12-04T01:18:00+00:00",
-      "age_hours": 29.5
-    },
-    {
-      "title": "ORNL Report Highlights Technology Transfer Achievements - Mirage News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNblFROUpTeTAxQ1lFQjQ0STJPWFc5YmM2WTMtRGlUMzZIOUl1ZnB2VVc5UzVrbkMyQmlqOXpSMFZaTjZiM3UtaFgwYWpVaWthNGdZZW8zN25qMW1wSEJaLVpESUgtNHliR1U0Zmw2VFRBS1VoUzhwMzNfc0tCUEt4d3FWUnQ?oc=5",
-      "description": "ORNL Report Highlights Technology Transfer Achievements    Mirage News",
-      "image_url": "",
-      "source": "Mirage News",
-      "category": "Technology & Inventions",
-      "published": "2026-12-04T00:08:00+00:00",
-      "age_hours": 30.7
+      "age_hours": 42.8
     },
     {
       "title": "Jim Stevenson and Tara Tanaka bought a 45-acre Florida swamp to save it from development; 15 years later, - The Times of India",
@@ -240,17 +340,17 @@
       "source": "The Times of India",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T23:25:00+00:00",
-      "age_hours": 31.4
+      "age_hours": 44.7
     },
     {
-      "title": "IU, Roche Diagnostics and IU Health establish framework for diagnostic research and innovation - News at IU",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONFRGcnNmQ0xZSHZRdXdPYlZkaDR6em5uTlRtWWszaGdYZXpsVjZkclV2dV9ORlJQNnNTN0paQ1ozR0E3X1UzLVRSTUNheVNYZENzRjRQNmhSMkhEVnpqblFTMk9sX1VRVnpMMUs2OGh3UzhPQVlqaXpRdVhLZ21EN3RxMkRhVGM?oc=5",
-      "description": "IU, Roche Diagnostics and IU Health establish framework for diagnostic research and innovation    News at IU",
+      "title": "The invisible disaster: Pollution, development and india’s journey towards viksit bharat - The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDNuRGdWSzBZWFUxUTA1MU54TERNcE5iZUVYd2NWakZhTFVrb1ZfVWt6d0lZYnhhbFJVN0xoOU5UMEs3RlhGZXZJSEJVUnRhUzgxanVZendiN2lhMGNVLWQzdlhrOUdHMXhGS0hoV1ZCNU45VHgyRWtnRmJKZ3dTWnFKX1dYUjFYT1l6SjJqVGdSRWtkbEpwNEgtOUZ4WndiX2paejNZSmFENl9QaUJQM1RyZkktcUQweHZyVEdTUDRubWJxUkVibtIByAFBVV95cUxQMDNuRGdWSzBZWFUxUTA1MU54TERNcE5iZUVYd2NWakZhTFVrb1ZfVWt6d0lZYnhhbFJVN0xoOU5UMEs3RlhGZXZJSEJVUnRhUzgxanVZendiN2lhMGNVLWQzdlhrOUdHMXhGS0hoV1ZCNU45VHgyRWtnRmJKZ3dTWnFKX1dYUjFYT1l6SjJqVGdSRWtkbEpwNEgtOUZ4WndiX2paejNZSmFENl9QaUJQM1RyZkktcUQweHZyVEdTUDRubWJxUkVibg?oc=5",
+      "description": "The invisible disaster: Pollution, development and india’s journey towards viksit bharat    The Pioneer",
       "image_url": "",
-      "source": "News at IU",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T22:00:58+00:00",
-      "age_hours": 32.8
+      "source": "The Pioneer",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-12-03T22:21:52+00:00",
+      "age_hours": 45.7
     },
     {
       "title": "Trump Signs Sweeping Bipartisan Permitting Reform Bill - NTD News",
@@ -260,7 +360,7 @@
       "source": "NTD News",
       "category": "Politics & Public Policy",
       "published": "2026-12-03T21:26:41+00:00",
-      "age_hours": 33.4
+      "age_hours": 46.6
     },
     {
       "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis) - news - Mongabay",
@@ -270,7 +370,17 @@
       "source": "news - Mongabay",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T21:08:03+00:00",
-      "age_hours": 33.7
+      "age_hours": 47.0
+    },
+    {
+      "title": "New AI research tool uncovers hidden tumor structures and patterns - News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHlPbXlFU3pFQnE5bmdDeW1pNlFsOXRUbkVVaTNsNHhOX2VZLWdWcmdEV1pGdXZxMEtpQVlWdU5DLURCTmI2Nm5NOGdoaXlpcGFNZnQwT1dkYWh6ZHFxOVNBTjRPUW4wbGVVMlhmR01yTXdhb29nVEVycGVzZ1lNaVpZQWNUYmNVal9uUG9saHZCZlBxaHFYWnpBeF9YUkZ6TVM1bF9Vbmk2ajIyLXJJX2dGX2s?oc=5",
+      "description": "New AI research tool uncovers hidden tumor structures and patterns    News-Medical",
+      "image_url": "",
+      "source": "News-Medical",
+      "category": "Science & Medicine",
+      "published": "2026-12-03T19:32:00+00:00",
+      "age_hours": 48.6
     },
     {
       "title": "PODCAST: Bartonella and Lyme disease — new research on brain symptoms, testing, and treatment - LymeDisease.org",
@@ -280,17 +390,7 @@
       "source": "LymeDisease.org",
       "category": "Science & Medicine",
       "published": "2026-12-03T19:03:04+00:00",
-      "age_hours": 35.8
-    },
-    {
-      "title": "Congress approves bipartisan permitting reform to lower energy costs and boost jobs - KATV",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPazdOUmxvTHhrVWlMRkZRODB6S1lFOXVQMjY2Nlk4MDI1czliaWNOTTBSQ2xqcFZFSk55M3FrUWZiTjFfVE95ZFJsY3EtV2pNM1dOd1pqeEZ6V0tKX1U3azc5RW9GZnl3T2Y0ZnFacEQtVnNPc2xqT2VTMHZzTGFXMkhldC13YlRXVVdyT1d3dkZldlczQzc4RGJ0THJ5aENkWWZEZFlfXy1wSVJFa1FMUmtBdVR6Q2FXeFRld3VORlY2cm50ZU9zbE0zdXNEVmw1STJBWGJSX0VlMFRET0xtMGhWWDRVWDdic0ZfM3NqVGhaQWxGYmVRcnJtLVdaVTAwX1RSSV9FbWVvcjdsTTdMdnZhQVhHUDJXMi03amdmWE1iZDFicXlYTm0zVWxaTUw0ajNTSEpDcUdydC1GX01PVF9nc1hkbzFIbXo5Wm9vODNxOTNVMGVkdlpoR0JKVGlwUE8wVUFBWE1rNmwzb0ZhSjJLcVlFVVdVRzU1SlBKOC1mZw?oc=5",
-      "description": "Congress approves bipartisan permitting reform to lower energy costs and boost jobs    KATV",
-      "image_url": "",
-      "source": "KATV",
-      "category": "Politics & Public Policy",
-      "published": "2026-12-03T18:49:52+00:00",
-      "age_hours": 36.0
+      "age_hours": 49.0
     },
     {
       "title": "UT MD Anderson Shares Latest Research Breakthroughs | Newswise - Newswise",
@@ -300,7 +400,7 @@
       "source": "Newswise",
       "category": "Science & Medicine",
       "published": "2026-12-03T18:05:00+00:00",
-      "age_hours": 36.8
+      "age_hours": 50.0
     },
     {
       "title": "India’s Remarkable Progress in Poverty Alleviation: A Milestone in Human Development - Daily Sun",
@@ -310,7 +410,7 @@
       "source": "Daily Sun",
       "category": "Economics & Statistics",
       "published": "2026-12-03T18:00:00+00:00",
-      "age_hours": 36.8
+      "age_hours": 50.1
     },
     {
       "title": "The Bayh-Dole Act | Meese Institute | AAF - Advancing American Freedom",
@@ -320,17 +420,7 @@
       "source": "Advancing American Freedom",
       "category": "Technology & Inventions",
       "published": "2026-12-03T17:26:40+00:00",
-      "age_hours": 37.4
-    },
-    {
-      "title": "Among the bones of a Bronze Age man buried in southwestern Russia, archaeologists found a grape-sized stone. It was most likely a 5,300-year-old kidney stone - Futura, le média qui explore le monde",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNVi1iaG9vLTc4emJBeVZLSlZld04tZ2luVWlHRTZMS3U3OEU2b01jZU1jNnNsLUNPSzQwZG9vMXllOXR3N0t5bXRyZ2h6d0cxXzR5bm41SFVoSVFLbmY5YjJ0TjVwYlVKWW9oQzI2am9ZTEdnMmptZzNGQWtEZjQxZW5SdUFYdjRMRGYtZzhFdUVFQ3FWWlpKdVhMaC1yN3ZaNV9TaWRxa2RxOFRkQllxUmQtOXM5YVo5cFlReXpjaGdZSTdILS13TVZkMEJvdkxXRmt6c3RoamxUSUptSTVUQXdJWE8zUllBX2xzTTctcllqb29qaGNtV2p5bmhJTnV2QzJ1TzczeWxLYTlMaFNwTmtweXpTS2VmZUZ3ZTB4RkpDUVhDNXZr?oc=5",
-      "description": "Among the bones of a Bronze Age man buried in southwestern Russia, archaeologists found a grape-sized stone. It was most likely a 5,300-year-old kidney stone    Futura, le média qui explore le monde",
-      "image_url": "",
-      "source": "Futura, le média qui explore le monde",
-      "category": "Archaeology & Anthropology",
-      "published": "2026-12-03T17:10:58+00:00",
-      "age_hours": 37.7
+      "age_hours": 50.6
     },
     {
       "title": "Stanford Cancer Institute and Eli Lilly Partner to Expand Access to Cancer Clinical Trials - Oncodaily",
@@ -340,7 +430,7 @@
       "source": "Oncodaily",
       "category": "Science & Medicine",
       "published": "2026-12-03T16:52:32+00:00",
-      "age_hours": 38.0
+      "age_hours": 51.2
     },
     {
       "title": "NFWF Announces $11.8 Million in Grants through Long Island Sound Futures Fund - National Fish and Wildlife Foundation",
@@ -350,7 +440,7 @@
       "source": "National Fish and Wildlife Foundation",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-03T16:01:41+00:00",
-      "age_hours": 38.8
+      "age_hours": 52.1
     },
     {
       "title": "New peptide reduces appetite without making food less enjoyable - New York Post",
@@ -360,7 +450,7 @@
       "source": "New York Post",
       "category": "Science & Medicine",
       "published": "2026-12-03T16:01:00+00:00",
-      "age_hours": 38.8
+      "age_hours": 52.1
     },
     {
       "title": "California opens world’s largest wildlife crossing, delivering on Governor Newsom’s promise to build more, faster - California State Portal | CA.gov",
@@ -370,7 +460,7 @@
       "source": "California State Portal | CA.gov",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-03T16:00:49+00:00",
-      "age_hours": 38.8
+      "age_hours": 52.1
     },
     {
       "title": "DNREC Accepting Proposals for Clean Water Act Section 319 Grants - WGMD - The Talk of Delmarva",
@@ -380,17 +470,17 @@
       "source": "WGMD - The Talk of Delmarva",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-03T15:10:12+00:00",
-      "age_hours": 39.7
+      "age_hours": 52.9
     },
     {
-      "title": "#Daily_Brief: #Italy commits €15 million to support Lake Boye ecosystem development in #Jimma Addis Abeba — Italy has committed €15 million to support environmental protection and green economic development in #Ethiopia, with a focus on the sustainab - Facebook",
+      "title": "#Daily_Brief: #Italy commits €15 million to support Lake Boye ecosystem development in #Jimma Addis Abeba — Italy has committed €15 million to support environmental protection and green economic development in #Ethiopia, with a focus on the sustainable management of the #Lake_Boye ecosystem in Jimma. https://addisstandard.com/brief/n-61708/ - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcmE2X2tfUkJCWFpWazNDS05JTlV6QVdLYjNPcDl6WV8yYVdYMUwxcHRURENhdkJjVXpBVjJZVWw0UkZPeGtsaDRNM2J3S1RRVlRGUXp5c1doR2xEUFp3czNnUG12VlNNRm9seGZhRkQ0Z0hwVFh5LWlTV3ZiRmVuMVRIaUNSNFdEVGFwX281OWVaNG5VVnFzWjVXMHNDbW9DdnlLcFdPUlhkb3JBV2k1U3V3OHZCUktTY1JNRHR1a3NWRUZoYW1OWnRMbm44T0RMN1F2NXRMVzNfWTVsTVNrdw?oc=5",
-      "description": "#Daily_Brief: #Italy commits €15 million to support Lake Boye ecosystem development in #Jimma Addis Abeba — Italy has committed €15 million to support environmental protection and green economic development in #Ethiopia, with a focus on the sustainab    Facebook",
+      "description": "#Daily_Brief: #Italy commits €15 million to support Lake Boye ecosystem development in #Jimma Addis Abeba — Italy has committed €15 million to support environmental protection and green economic development in #Ethiopia, with a focus on the sustainable management of the #Lake_Boye ecosystem in Jimma. https://addisstandard.com/brief/n-61708/    Facebook",
       "image_url": "",
       "source": "Facebook",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-03T15:00:39+00:00",
-      "age_hours": 39.8
+      "age_hours": 53.1
     },
     {
       "title": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists - Global South Opportunities",
@@ -400,7 +490,7 @@
       "source": "Global South Opportunities",
       "category": "Science & Medicine",
       "published": "2026-12-03T14:04:02+00:00",
-      "age_hours": 40.8
+      "age_hours": 54.0
     },
     {
       "title": "Ecosystem Recovering Thanks to Successful Climate Resilience Effort in Samoa - PCT magazine.",
@@ -410,7 +500,7 @@
       "source": "PCT magazine.",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T14:00:00+00:00",
-      "age_hours": 40.8
+      "age_hours": 54.1
     },
     {
       "title": "LivaNova to Highlight New CORE-VNS Study Research on Seizure Outcomes, Healthcare Resource Utilization, and Access to Care at American Epilepsy Society 2026 Annual Meeting - Business Wire",
@@ -420,7 +510,7 @@
       "source": "Business Wire",
       "category": "Science & Medicine",
       "published": "2026-12-03T14:00:00+00:00",
-      "age_hours": 40.8
+      "age_hours": 54.1
     },
     {
       "title": "Only 242 mountain gorillas remained in the Virunga Mountains in 1981. Then patrols and vets moved in and the latest estimate arrived - A-Z Animals",
@@ -430,7 +520,7 @@
       "source": "A-Z Animals",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T13:56:00+00:00",
-      "age_hours": 40.9
+      "age_hours": 54.2
     },
     {
       "title": "Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account - Just Security",
@@ -440,7 +530,17 @@
       "source": "Just Security",
       "category": "Politics & Public Policy",
       "published": "2026-12-03T13:53:46+00:00",
-      "age_hours": 40.9
+      "age_hours": 54.2
+    },
+    {
+      "title": "The MUHC Foundation fuels a bold new approach to organ transplantation - The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcUFKMUZsZXpWeHhHekRxVERmOGFKM05hZko5U0RteFRPVGVaZzJjMnVkdjhEem8xSnU2YWYyNHBObWxBRlBsemNLV25tcTRSam1fNWZwb2lpQWctUlVuVVFLM2VnaVlDMFQ5MEhHaFFKTHQ3QWpSd09SMEN2YWdkOVB2dUUyMjlhMFNzZVZ0c0lva1M1Szg0MkVsZktvNy1oODFLMjZ5UjF1d2FsUjFoM3ZjN29xa1F5SG1YZUJtb2VwcTlvV3kzYkh4VWxwX0dlSkR0U21WNFJ3TFVB0gHiAUFVX3lxTE9uTjlpa0paLVBobnZGbDlxM3pHSkJaYmN2RUp3RGlRU3hfQmg3bThVbkYtUXZiV2RVTkdtUnJhTWR6d3FvSkNKSklfYVQ0Z2x0dkpOQ1VPaVFTSVBJbVMxeTQtQU9EV1E2MHVpM194V2VSYUx1ZjBkVVA4Tk9aUTlUSVphQmlPTEM3bnJKbDlzanhqekJVYlNmSjNzVUFzNVBxcDFfZk9XTHBLcE1JODFCRTQ2Z25tRTU2V0ZuWTFGSFJXVHU3LTVqS2JZYkdSQzd1ZUNBUHY0MVdrT25FWmZiVFE?oc=5",
+      "description": "The MUHC Foundation fuels a bold new approach to organ transplantation    The Manila Times",
+      "image_url": "",
+      "source": "The Manila Times",
+      "category": "Science & Medicine",
+      "published": "2026-12-03T13:06:43+00:00",
+      "age_hours": 55.0
     },
     {
       "title": "Ice Age hunter-gatherers in France kept meeting newcomers, study finds - Archaeology News Online Magazine",
@@ -450,7 +550,7 @@
       "source": "Archaeology News Online Magazine",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-03T12:32:30+00:00",
-      "age_hours": 42.3
+      "age_hours": 55.6
     },
     {
       "title": "BRIC-NABI, Mohali, Organises IISF 2026 Curtain Raiser and Open Day to Foster Scientific Curiosity Among Young Students - www.pib.gov.in",
@@ -460,7 +560,7 @@
       "source": "www.pib.gov.in",
       "category": "Technology & Inventions",
       "published": "2026-12-03T12:11:00+00:00",
-      "age_hours": 42.7
+      "age_hours": 55.9
     },
     {
       "title": "Thanh Hoa: Firmly committed to double-digit growth targets, GRDP to increase by 11.1% or more by 2027. - Vietnam.vn",
@@ -470,7 +570,7 @@
       "source": "Vietnam.vn",
       "category": "Economics & Statistics",
       "published": "2026-12-03T11:52:25+00:00",
-      "age_hours": 43.0
+      "age_hours": 56.2
     },
     {
       "title": "Arabian Oryx Moves Out of Threatened Categories After Four Decades of Saudi Conservation Efforts - وكالة الأنباء السعودية",
@@ -480,7 +580,7 @@
       "source": "وكالة الأنباء السعودية",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T11:44:30+00:00",
-      "age_hours": 43.1
+      "age_hours": 56.4
     },
     {
       "title": "Cheetah in India: From Extinction in 1952 to 62 in 2026 – The Story From Reintroduction to Natural Reproduction - Jagran Josh",
@@ -490,7 +590,7 @@
       "source": "Jagran Josh",
       "category": "Wildlife & Conservation",
       "published": "2026-12-03T11:13:30+00:00",
-      "age_hours": 43.6
+      "age_hours": 56.9
     },
     {
       "title": "BioNTech founders and Alnylam chief among international industry leaders elected to the Academy - The Academy of Medical Sciences.",
@@ -500,107 +600,7 @@
       "source": "The Academy of Medical Sciences.",
       "category": "Science & Medicine",
       "published": "2026-12-03T10:00:00+00:00",
-      "age_hours": 44.8
-    },
-    {
-      "title": "Google's CellGemma Opens a New Front in the Fight Against Cancer - Distilled Post",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkRMU05LRkVEbHhPSzNRWHdnQldYanhkMjYtRkVmQllXZ2VaVTF6c3hkZFRVeEVuZ04wVW0ySWlHYWJBOGttNkh6YjBmNmVpYVN2dzhJa2JUSXJLRW0wMWx5QmNyeDdJSFF3M0c3TUlwa0JrWUt2c2JRN1ZQVGs3NGk1QlBpOEtzdEd1aW9EQ29HNnBxLWpyMTFhaGtRWlk?oc=5",
-      "description": "Google's CellGemma Opens a New Front in the Fight Against Cancer    Distilled Post",
-      "image_url": "",
-      "source": "Distilled Post",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T09:45:51+00:00",
-      "age_hours": 45.1
-    },
-    {
-      "title": "UMSOP Advances National Research Standing with $38.1 Million in Sponsored Funding in FY26 - The University of Maryland, Baltimore",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPenZNeE43UUtCNnYxOTF0NDluLWpPMWwwNU44UGF0V1Nkc01WcXBmb0ljWU9ScU1SR0RwT0swSW5XMHF6Nk1ubkE5RXdKam92d28wXzd5UVR4M2ZBZ0diQS1XMFVETWZNeXJiY2IwU0JJZzltRjlSUnFEdkl2dW93SWlMQnlBdlhySDhoTmE0WjViblQ1MTM4c1IzZGVlZmpHZVdiWmdia21Ucm9pdmV3WHhWWUozaThudmF3ZldNRUVEdGFkZDE4NDNmbWk1dkU?oc=5",
-      "description": "UMSOP Advances National Research Standing with $38.1 Million in Sponsored Funding in FY26    The University of Maryland, Baltimore",
-      "image_url": "",
-      "source": "The University of Maryland, Baltimore",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T08:00:00+00:00",
-      "age_hours": 46.8
-    },
-    {
-      "title": "Dr. Muda Yusuf Urges Africa to Rethink Development Strategy, Prioritise Productivity and Structural Transformation at UNILAG Lecture - University Of Lagos - University Of Lagos",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQkk1QjhaTGxsaEdGU29ESHk5TjVkVDhWbXpIN29wM2xhZEk5OUdTdm9meUtqLXo5dW53TVhyX2FtVUVSZzBnejFnTDMzWFRMQlNweXZHY3k2bnFKSGI3WkhWaU1XMWdnLTYxWDB6NjVqYzRaM25nVkxOS2NBYWJBYUZiSUhIQ3ZwTXlxSjZoZ3c0TG5xczJqRWFaY1k2NGR2YWVFTVRHYlZmaFpLV195VmZ6a05YSkxwZk5ZLS1WczR1SV9OV2Y5dzdCWVRMWnp5OWd1WFAyd3ZBQXBJSnhkM2N5TkM5Zllh?oc=5",
-      "description": "Dr. Muda Yusuf Urges Africa to Rethink Development Strategy, Prioritise Productivity and Structural Transformation at UNILAG Lecture - University Of Lagos    University Of Lagos",
-      "image_url": "",
-      "source": "University Of Lagos",
-      "category": "Economics & Statistics",
-      "published": "2026-12-03T08:00:00+00:00",
-      "age_hours": 46.8
-    },
-    {
-      "title": "UK Biodiversity Indicators: Conservation Effort Rises, But Wildlife Recovery Remains Elusive - AZoCleantech",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNnNKUDBOTVFFcENNZkdtR0NIX2dFeldoX1RzWHlhRjJGX3VDYzJFcU1uYjJkekZFOXc5Q0xoaUx6V01ub0p1SGdmdHp3bW1lOG80aGcwdnRrWVR4RnRHMw?oc=5",
-      "description": "UK Biodiversity Indicators: Conservation Effort Rises, But Wildlife Recovery Remains Elusive    AZoCleantech",
-      "image_url": "",
-      "source": "AZoCleantech",
-      "category": "Wildlife & Conservation",
-      "published": "2026-12-03T07:33:00+00:00",
-      "age_hours": 47.3
-    },
-    {
-      "title": "CHOP's D3b Marks 10 Years as Its Collaborative Research Model Advances to National Scale - BioBuzz",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSW9rcU9SbF93M3F5QWk0MU1IVzFaNnNTNk5JZXJLdW1BWWUxaklPdDBlRG9nR21zRmZ2OHFWZU9McHVQUzQ3OWRLejAzUnZnTnNnazE4S3Q0Wk5RdEM0aFluZ09xMDVsQ29tQjhWS014SkZ4cVJUal9qMmYwZHRzaks0S1NzVjdGejNwVGxWVTA1aGI0dkhzOGY1SQ?oc=5",
-      "description": "CHOP's D3b Marks 10 Years as Its Collaborative Research Model Advances to National Scale    BioBuzz",
-      "image_url": "",
-      "source": "BioBuzz",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T05:23:31+00:00",
-      "age_hours": 49.4
-    },
-    {
-      "title": "ASCO opens abstract submissions for Breakthrough 2027 in Singapore - Korea Biomedical Review",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12QW5nTlhnTUlocmNicVdtVnJSbzFtbTBFUm1LajBhdXVKNlZyOW1tM3BzcGE1R3V3d2Q2SE9GSVdIM1djX295MFE4QUxCQ3FtM2FuckZPOXRVMmFfemk5VjYxcTBUcUN3Vi1GYzZ30gFyQVVfeXFMUEo5RjV3RFFGenRZcERtOGc4Z0lCa2N1NEdtbGxGUjZPY19UMnJ5Zjh1M1JlaFVxa2l3SnppZFBIU0F2OVZuVlRRUll1MDJqNktXb3dOaVdJSG1JVVp3bHZkd3dqbHBCX19IamhuUWVlZi1R?oc=5",
-      "description": "ASCO opens abstract submissions for Breakthrough 2027 in Singapore    Korea Biomedical Review",
-      "image_url": "",
-      "source": "Korea Biomedical Review",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T04:43:03+00:00",
-      "age_hours": 50.1
-    },
-    {
-      "title": "MidCoast Council Earns Sustainability Advantage Silver Status - Mirage News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEkxN084MkNsY0NwVFo3WU5MNnhGeEhPc1BtMGtyNnRBbmVoTjU3cHpIZnYyQS10bDdXcU9aNGU3U2FtZnA3VTNreDEzem9SUDNRYWw1VlhvOUwyaTFPMWRITENjMG9UVEU5ZFMxQjN3V0ZrNG1rc0lzZm9XODFnWmRDdEdVY3BNa2Jr?oc=5",
-      "description": "MidCoast Council Earns Sustainability Advantage Silver Status    Mirage News",
-      "image_url": "",
-      "source": "Mirage News",
-      "category": "Environment & Climate Solutions",
-      "published": "2026-12-03T03:12:00+00:00",
-      "age_hours": 51.6
-    },
-    {
-      "title": "American Society of Clinical Oncology (ASCO) announces Program Committee Leadership for 2027 ASCO Breakthrough meeting and calls for novel oncology abstract submissions - Malay Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSzRnSGd6NDNnQnlkOWRmaUdBRExxbU50VlJhczNjRGVlak9KSGhBUTI1OHZRdkctaEMwcXlpQVI5UjlzZ0RzUzNWUVdLcXhyMkVSV3ZWSlVxVWxKTnlXWFJMby1IbmJLLVphS0ttQ2hROURIb3kzbloxZUl0a1FiWHNYTFNuLUZlMlVOUFBPdzhYRUxDRm4wb1ZreTdVMjQweHVuVjhTOW9tcmZoTE5hUy14cVNmSW0zM1pDTnNqOUJSOEg5aTJvRjdwZWNQUllGTjdRRkxBaUliN2RZSWpyZE1LTVZvUHRjVjg3YkpzUWFtamQ1NFQ2WnZwNFFrTFowV0pkVkxmaXVSbVlxNGFsRmNDaC1RMVVsWVRvUktoMGFoY2prQ1VVY1pkSlM4UExOTDFVeU1VZkdhY2t4U3R2ZDR2TkYyTDdfX1Y4WVFvOVZ5U3pPNllkSTVnMNIB2wJBVV95cUxQSzRnSGd6NDNnQnlkOWRmaUdBRExxbU50VlJhczNjRGVlak9KSGhBUTI1OHZRdkctaEMwcXlpQVI5UjlzZ0RzUzNWUVdLcXhyMkVSV3ZWSlVxVWxKTnlXWFJMby1IbmJLLVphS0ttQ2hROURIb3kzbloxZUl0a1FiWHNYTFNuLUZlMlVOUFBPdzhYRUxDRm4wb1ZreTdVMjQweHVuVjhTOW9tcmZoTE5hUy14cVNmSW0zM1pDTnNqOUJSOEg5aTJvRjdwZWNQUllGTjdRRkxBaUliN2RZSWpyZE1LTVZvUHRjVjg3YkpzUWFtamQ1NFQ2WnZwNFFrTFowV0pkVkxmaXVSbVlxNGFsRmNDaC1RMVVsWVRvUktoMGFoY2prQ1VVY1pkSlM4UExOTDFVeU1VZkdhY2t4U3R2ZDR2TkYyTDdfX1Y4WVFvOVZ5U3pPNllkSTVnMA?oc=5",
-      "description": "American Society of Clinical Oncology (ASCO) announces Program Committee Leadership for 2027 ASCO Breakthrough meeting and calls for novel oncology abstract submissions    Malay Mail",
-      "image_url": "",
-      "source": "Malay Mail",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T02:13:24+00:00",
-      "age_hours": 52.6
-    },
-    {
-      "title": "American Society of Clinical Oncology (ASCO) announces Program Committee Leadership for 2027 ASCO Breakthrough meeting and calls for novel oncology abstract submissions - DagangNews",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd0FwYVhDVmFnR1EwSUJvM2V6UUFPTVQ3VW9kNVFfRDhXWXNXMmJCUTZBWnoyOUNpZGxxcm9saVZUWmk3SC1UUHI3ZFQwa2lMblZVTVlnTXlKZHYydGZ5V1kwOE8wOElXRGp3UjZzUkl2MHk3ZzJQVWIyMWFNZDhZVUExWVRvdThDM2FLcWlNeXJadDlCTUluSEQ3VnBtQURYbERlRXpIRjBaWmRHYld6NFBQM2ZHaWxuc1BWOThFbC1vVXN1ODJ5VU9ZVThEbHFvd0ZWcFN4OVB5elJTZV9kYXdWd1dkQUQxazhBTXhhckNBN3JZbVVha3QwMUIwWHZHSGRDZERaUlVGNTM5aXIzaHpnd29KNy01dzJNRmZKOHNyd3JocGZBSTFJS2g?oc=5",
-      "description": "American Society of Clinical Oncology (ASCO) announces Program Committee Leadership for 2027 ASCO Breakthrough meeting and calls for novel oncology abstract submissions    DagangNews",
-      "image_url": "",
-      "source": "DagangNews",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T02:00:48+00:00",
-      "age_hours": 52.8
-    },
-    {
-      "title": "Tampa General Hospital and TMAB Therapeutics Announce Strategic Partnership to Advance Radiopharmaceutical Innovation - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa0RqOGdSTUt3RzMyb1ByYVFBSHFwamlJcWpxemxrSTJ3eEt0NHNxWlV4R2NMaWJYVmI5YzZPOWF6Zmc5NG5YdGZ4RDB3MFhGNUpfOUUzMzdCTU1KRUhGOUNJTFdzelpqYmVqeFJfY0pySC13eWNaY2VpTkt0eEozUmRtLTh5UkdhRnFoNzdXMkc0VVhpelZYSW0wblBFVEhJTm15ZEdhVGdvOGh2dHkwNXlVZUF2eDdnQTlOVVMwR3lKYnRNdDVoUkVQQXFBb2FGN3NzeFVwN2tQTVpFOGVJNmhLbjdhcW1uVUU3cjZB?oc=5",
-      "description": "Tampa General Hospital and TMAB Therapeutics Announce Strategic Partnership to Advance Radiopharmaceutical Innovation    BioSpace",
-      "image_url": "",
-      "source": "BioSpace",
-      "category": "Science & Medicine",
-      "published": "2026-12-03T01:17:45+00:00",
-      "age_hours": 53.5
+      "age_hours": 58.1
     }
   ]
 }
