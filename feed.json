@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-24T13:30:20.030762+00:00",
+  "updated": "2026-12-24T22:36:20.029753+00:00",
   "count": 60,
   "articles": [
+    {
+      "title": "India’s extreme poverty rate fell from 27.1% to 2.6% between 2011 and 2023: World Bank - DD News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEZCZ1JnX3UxejhCcWFKTnF2Sl9Mc0lfQXJteUNUTS1WbDNfekFDU3VHeE1KUXNxdUw1LUI2c0RZX3dWdWNDZkJKMFJkR0R2TVJyRzhBbFhFcklDdVNhcEwxQnhORkY2bVk2bXVwd3dwQzBDeC1xSU1sZk1aOUdnNmZ3a0ItOW9rVUdwWE9DOUpZVl9zVXNvTWZHWTlKRU5VekJZZzF2SHlUXzRoSVE?oc=5",
+      "description": "India’s extreme poverty rate fell from 27.1% to 2.6% between 2011 and 2023: World Bank    DD News",
+      "image_url": "",
+      "source": "DD News",
+      "category": "Economics & Statistics",
+      "published": "2026-12-24T19:07:26+00:00",
+      "age_hours": 3.5
+    },
+    {
+      "title": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists - Global South Opportunities",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vWmZZWWp0RXIySFNGQTRLY1Nxb0taSVA3akk3cmR2V0ptZ3ZkdkYzMW5ZQlhCLURwaHY5Vl9sY1pnRGNDb05Kb0M1RV9oWmFsb1lvUnJPTG5FV3hsXzA4VnhJd0pVN0ZpTVlJajUwZw?oc=5",
+      "description": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists    Global South Opportunities",
+      "image_url": "",
+      "source": "Global South Opportunities",
+      "category": "Science & Medicine",
+      "published": "2026-12-24T18:39:47+00:00",
+      "age_hours": 3.9
+    },
+    {
+      "title": "New archaeological findings highlight unique value of Bac Ninh's ancient boats - Vietnam+ (VietnamPlus)",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEw0S3FnLUxpQk5YTnpaZkFxcTV5amJxMUctTFQ4WkJqRjVwWW5MaUtkOURnalA3UjN6Nzh6YzlSYzhVZzB4MkJBU3ZYMnRrTGowV1ZDQmRzRXRRbFA5WDg0SkpjWHB1TlhLdzFuRHFqVmRvWEtvc0d3S2VJMHRaWWIxXzFmaV9qME5idGFTVjBBcmRIUG9HdnVUUzFEd3B6Y1RqcWlCdkctX0RLT3BXcEt2VkloaDItdEE?oc=5",
+      "description": "New archaeological findings highlight unique value of Bac Ninh's ancient boats    Vietnam+ (VietnamPlus)",
+      "image_url": "",
+      "source": "Vietnam+ (VietnamPlus)",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-24T16:24:00+00:00",
+      "age_hours": 6.2
+    },
+    {
+      "title": "Americans Want a Stronger Economy - RealClearHealth",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1hIaTdPWS1YUlB5VnNrLThuN0lfbmJHc25Cd2FHRTNmTklocFVXQ0VNVkdZRHVpMnR5REIyMHZDamE1dk00Nm1neVljelh5eGNaRDRuNnpZb2JXRVFNT0MxbU1sZWQwVG9uSVdKejRmOEpvS1J0WXJSWjFZSmJGTUJVTEFGYkx2bndXU1FRV2JReUVONlpadUVhRHFKUGp6Tmc?oc=5",
+      "description": "Americans Want a Stronger Economy    RealClearHealth",
+      "image_url": "",
+      "source": "RealClearHealth",
+      "category": "Science & Medicine",
+      "published": "2026-12-24T16:01:59+00:00",
+      "age_hours": 6.6
+    },
+    {
+      "title": "New window into the human brain could unlock personalized treatments for depression - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5",
+      "description": "New window into the human brain could unlock personalized treatments for depression    Medical Xpress",
+      "image_url": "",
+      "source": "Medical Xpress",
+      "category": "Science & Medicine",
+      "published": "2026-12-24T16:00:08+00:00",
+      "age_hours": 6.6
+    },
+    {
+      "title": "CRISPR Could Change How We Treat Disease — Here Are 5 Recent Breakthroughs - Discover Magazine",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUZ1UmJ2VF9pNzVicG56cUpJaXRSTU1ERXYwY0lZUElaeWFiUzlnakw1LWgxMU1rMXpUd2NfS1JMb1p1V29rOXZ0SkdYbS0ycXFqRm9IQ2N4ZnBSdEpIc05ZQmhhdjVucGU4RW9OMkR2Sld0ZEttZE51ZnBjNjZLcEVZVTl3YTNacnl5Y2lucjhGRTVQTG1icURzcDlNbjhTWWpTZXJjdk1PcHpmOEl0aQ?oc=5",
+      "description": "CRISPR Could Change How We Treat Disease — Here Are 5 Recent Breakthroughs    Discover Magazine",
+      "image_url": "",
+      "source": "Discover Magazine",
+      "category": "Science & Medicine",
+      "published": "2026-12-24T14:04:05+00:00",
+      "age_hours": 8.5
+    },
+    {
+      "title": "India Restores 1.84 Lakh Hectares of Forests Under Green India Mission; 62,876 Hectares Covered in Last Five Years - Indian Masterminds",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY250Ql9pOUZ4TDU5bWpiSG1EYUNLRW9QbVZHTHZtZlZGNEIza0tEOS1KZUJycHdOanBfdlFPSWZwSm1iZ1FxRnJUb09YdGQtSXNCRjk1LXc4SDR3SEhjLXBnZHZTYV9qWFRmMnFDVmJCSEpjYzZvU0JjUWdDYmVhOWpCekItNk1tckp3NXkwRjZYNVZVSllnRkM0U1licHBxTTlBWV93?oc=5",
+      "description": "India Restores 1.84 Lakh Hectares of Forests Under Green India Mission; 62,876 Hectares Covered in Last Five Years    Indian Masterminds",
+      "image_url": "",
+      "source": "Indian Masterminds",
+      "category": "Environment & Climate Solutions",
+      "published": "2026-12-24T13:08:53+00:00",
+      "age_hours": 9.5
+    },
+    {
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data - DD News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmk5T3VfZEk1OXZ6UnVkMU53OHV1RF9FaGM1bWNLS2VvR1R6R1RoV1MxbTg4aVgwZnBHWGUzWUJGb3M2X3ZHVWt1a19rNmxfWnFQcnZpRE9Sc1hNeVhMOV9Uc3NDSUhZRE1vN0NUSW1ZaW9MaXpoclcySXJsQUIyTUw3TG1TS29SaldRRVp0SWU2dXFVY0kyUHVDcEx3ZGZjZXBQcEZPRTdXcHZQbFNQODVEcUs?oc=5",
+      "description": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data    DD News",
+      "image_url": "",
+      "source": "DD News",
+      "category": "Economics & Statistics",
+      "published": "2026-12-24T10:48:43+00:00",
+      "age_hours": 11.8
+    },
     {
       "title": "Science and technology pave the way to enhancing the value of agricultural products. - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVFMdXJYR2xkdXhQTHhUaFBieEhGVVM5MGdobWIyZHNheC1fajBMU3B1WWRiSmV6d0VaTXVCMDlmTFdHTHU5eEg1R1ZCMmdLVUJmTmZkRVBkLUluelVCUUoyWU5HRTYyNFRZNWlaUGM0YjkxX1l6alVZOUhYbEJIX2QxaVBfUQ?oc=5",
@@ -10,7 +90,7 @@
       "source": "Vietnam.vn",
       "category": "Technology & Inventions",
       "published": "2026-12-24T10:38:25+00:00",
-      "age_hours": 2.9
+      "age_hours": 12.0
     },
     {
       "title": "50 crore out of poverty? CPI MP flags differing indicators, seeks explanation from Nirmala Sitharaman - ET Now",
@@ -20,7 +100,7 @@
       "source": "ET Now",
       "category": "Economics & Statistics",
       "published": "2026-12-24T10:01:52+00:00",
-      "age_hours": 3.5
+      "age_hours": 12.6
     },
     {
       "title": "America Won’t Beat China by Undermining Its Own Entrepreneurs | Opinion - Newsweek",
@@ -30,7 +110,7 @@
       "source": "Newsweek",
       "category": "Science & Medicine",
       "published": "2026-12-24T10:00:00+00:00",
-      "age_hours": 3.5
+      "age_hours": 12.6
     },
     {
       "title": "Qatar advances medical innovation through healthcare-research integration - The Peninsula Qatar",
@@ -40,7 +120,7 @@
       "source": "The Peninsula Qatar",
       "category": "Science & Medicine",
       "published": "2026-12-24T06:18:15+00:00",
-      "age_hours": 7.2
+      "age_hours": 16.3
     },
     {
       "title": "World Bank warns most jobs created in Kenya not lifting workers out of poverty - People Daily",
@@ -50,7 +130,7 @@
       "source": "People Daily",
       "category": "Economics & Statistics",
       "published": "2026-12-24T05:58:08+00:00",
-      "age_hours": 7.5
+      "age_hours": 16.6
     },
     {
       "title": "Anwar's Reform Agenda Must Deliver Tangible Results - Sarawak Tribune",
@@ -60,17 +140,7 @@
       "source": "Sarawak Tribune",
       "category": "Politics & Public Policy",
       "published": "2026-12-24T00:57:31+00:00",
-      "age_hours": 12.5
-    },
-    {
-      "title": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists - Global South Opportunities",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vWmZZWWp0RXIySFNGQTRLY1Nxb0taSVA3akk3cmR2V0ptZ3ZkdkYzMW5ZQlhCLURwaHY5Vl9sY1pnRGNDb05Kb0M1RV9oWmFsb1lvUnJPTG5FV3hsXzA4VnhJd0pVN0ZpTVlJajUwZw?oc=5",
-      "description": "Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists    Global South Opportunities",
-      "image_url": "",
-      "source": "Global South Opportunities",
-      "category": "Science & Medicine",
-      "published": "2026-12-23T23:47:14+00:00",
-      "age_hours": 13.7
+      "age_hours": 21.6
     },
     {
       "title": "Senate approves permitting bill with nuclear energy amendments—what’s next? -- ANS / Nuclear Newswire - American Nuclear Society -- ANS",
@@ -80,7 +150,17 @@
       "source": "American Nuclear Society -- ANS",
       "category": "Politics & Public Policy",
       "published": "2026-12-23T21:30:04+00:00",
-      "age_hours": 16.0
+      "age_hours": 25.1
+    },
+    {
+      "title": "5 States Where River Otters Have Been Successfully Restored to Waterways They Vanished From - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQk80UXNzZnROWEJIZHplNklOUkhhU3JwQWtPbnlma3BNa09hODhaZmQ0b3NzV19yZnpBaVhUa1BBRlN0NXNnVzJOS1IxNlJIcTFvNDFLNE8xcG5hRDVzTVVpZ2xuTzJtU0dvM3VYQXdCMDRKUUF6S2wyM1J6OW9XcmZxcW4xczZZMFBJZjY0VERORkJRdkR3Y2NrZWZ6WEp0QU1TSjlaWUVhWUhkOWxnV1ZBQmlWTUhTRDVPNG9nbzd0NW1qSmtwcnVRaklOVFd6RllnRXltRWxWd1hJR1RqVHV2S19HMnZHcV9TV3h0SDJWZWRVbGNKRDhR?oc=5",
+      "description": "5 States Where River Otters Have Been Successfully Restored to Waterways They Vanished From    NewsBreak: Local News & Alerts",
+      "image_url": "",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "Wildlife & Conservation",
+      "published": "2026-12-23T21:13:34+00:00",
+      "age_hours": 25.4
     },
     {
       "title": "Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar",
@@ -90,7 +170,7 @@
       "source": "The American Bazaar",
       "category": "Science & Medicine",
       "published": "2026-12-23T20:07:36+00:00",
-      "age_hours": 17.4
+      "age_hours": 26.5
     },
     {
       "title": "Industry and Academia Team Up at First-Ever ‘Future of Oncology’ Summit - Yale School of Medicine",
@@ -100,7 +180,7 @@
       "source": "Yale School of Medicine",
       "category": "Science & Medicine",
       "published": "2026-12-23T19:17:31+00:00",
-      "age_hours": 18.2
+      "age_hours": 27.3
     },
     {
       "title": "What Are The Biggest Medical Breakthroughs Of 2026? - WE News English",
@@ -110,7 +190,7 @@
       "source": "WE News English",
       "category": "Science & Medicine",
       "published": "2026-12-23T19:07:30+00:00",
-      "age_hours": 18.4
+      "age_hours": 27.5
     },
     {
       "title": "India’s Progress towards Poverty Reduction and Inclusive Growth - Press Information Bureau",
@@ -120,27 +200,7 @@
       "source": "Press Information Bureau",
       "category": "Economics & Statistics",
       "published": "2026-12-23T18:35:35+00:00",
-      "age_hours": 18.9
-    },
-    {
-      "title": "5 States Where River Otters Have Been Successfully Restored to Waterways They Vanished From - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQk80UXNzZnROWEJIZHplNklOUkhhU3JwQWtPbnlma3BNa09hODhaZmQ0b3NzV19yZnpBaVhUa1BBRlN0NXNnVzJOS1IxNlJIcTFvNDFLNE8xcG5hRDVzTVVpZ2xuTzJtU0dvM3VYQXdCMDRKUUF6S2wyM1J6OW9XcmZxcW4xczZZMFBJZjY0VERORkJRdkR3Y2NrZWZ6WEp0QU1TSjlaWUVhWUhkOWxnV1ZBQmlWTUhTRDVPNG9nbzd0NW1qSmtwcnVRaklOVFd6RllnRXltRWxWd1hJR1RqVHV2S19HMnZHcV9TV3h0SDJWZWRVbGNKRDhR?oc=5",
-      "description": "5 States Where River Otters Have Been Successfully Restored to Waterways They Vanished From    NewsBreak: Local News & Alerts",
-      "image_url": "",
-      "source": "NewsBreak: Local News & Alerts",
-      "category": "Wildlife & Conservation",
-      "published": "2026-12-23T15:13:34+00:00",
-      "age_hours": 22.3
-    },
-    {
-      "title": "The 26 Coolest Scientific Achievements of 2026 - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
-      "description": "The 26 Coolest Scientific Achievements of 2026    The New York Times",
-      "image_url": "",
-      "source": "The New York Times",
-      "category": "Science & Medicine",
-      "published": "2026-12-23T15:01:00+00:00",
-      "age_hours": 22.5
+      "age_hours": 28.0
     },
     {
       "title": "How medical breakthroughs reach patients - Gulf Breeze News",
@@ -150,7 +210,7 @@
       "source": "Gulf Breeze News",
       "category": "Science & Medicine",
       "published": "2026-12-23T13:37:38+00:00",
-      "age_hours": 23.9
+      "age_hours": 33.0
     },
     {
       "title": "Sustainable Data Centre Development: Reducing Environmental - Business News This Week",
@@ -160,7 +220,7 @@
       "source": "Business News This Week",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-23T13:05:55+00:00",
-      "age_hours": 24.4
+      "age_hours": 33.5
     },
     {
       "title": "From Planning to Delivery: What Zimbabwe and Africa Can Learn from China’s 2027 Economic Priorities - Herald.co.zw",
@@ -170,7 +230,7 @@
       "source": "Herald.co.zw",
       "category": "Economics & Statistics",
       "published": "2026-12-23T12:55:07+00:00",
-      "age_hours": 24.6
+      "age_hours": 33.7
     },
     {
       "title": "More swamp deer but fewer fawns in Manas’ growing population - Meghalaya Monitor",
@@ -180,7 +240,7 @@
       "source": "Meghalaya Monitor",
       "category": "Wildlife & Conservation",
       "published": "2026-12-23T12:35:21+00:00",
-      "age_hours": 24.9
+      "age_hours": 34.0
     },
     {
       "title": "2026: A Year of Breakthroughs and Progress - News of Bahrain",
@@ -188,19 +248,9 @@
       "description": "2026: A Year of Breakthroughs and Progress    News of Bahrain",
       "image_url": "",
       "source": "News of Bahrain",
-      "category": "Wildlife & Conservation",
+      "category": "Science & Medicine",
       "published": "2026-12-23T12:17:26+00:00",
-      "age_hours": 25.2
-    },
-    {
-      "title": "The $1tr dream: Why national income doesn’t tell the whole story - The Citizen",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWdaY3Fsc2pOc0cwckRuNE1iOTdaTUNwUkVVbFBQbnE2ckNjYXJKM05QNWRRT2M3UnNBSURlM1NqOXN1SHZwbDRVcEFkU1Nmb2pHLW1BamFSczhnQ0ZoRzRiY0ZaRzF2V1ppREF6Q0J4NGRDRDk3RFFMT29RRFZpMkh1dUtlRDB2WjlMaDJvMnFvUFVNSUVZQmgtUGxSVkZwYW1rTTJ3Sk5RakJHTGp3TlBUYXI?oc=5",
-      "description": "The $1tr dream: Why national income doesn’t tell the whole story    The Citizen",
-      "image_url": "",
-      "source": "The Citizen",
-      "category": "Economics & Statistics",
-      "published": "2026-12-23T12:09:24+00:00",
-      "age_hours": 25.3
+      "age_hours": 34.3
     },
     {
       "title": "NSAC Advice on Implementing Nature Restoration in Fisheries - The Fishing Daily",
@@ -210,7 +260,7 @@
       "source": "The Fishing Daily",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-23T11:16:01+00:00",
-      "age_hours": 26.2
+      "age_hours": 35.3
     },
     {
       "title": "Year-ender 2026: Medical discoveries that could change healthcare, from pancreatic cancer drugs to new vaccine - CNBC TV18",
@@ -220,7 +270,7 @@
       "source": "CNBC TV18",
       "category": "Science & Medicine",
       "published": "2026-12-23T09:05:25+00:00",
-      "age_hours": 28.4
+      "age_hours": 37.5
     },
     {
       "title": "A year of impact: A look back at UK in 2026 - UKNow",
@@ -230,7 +280,37 @@
       "source": "UKNow",
       "category": "Science & Medicine",
       "published": "2026-12-23T08:00:33+00:00",
-      "age_hours": 29.5
+      "age_hours": 38.6
+    },
+    {
+      "title": "Humber seagrass planting trial shows success - Denkstrom",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHNiczJnZ1JUaU9vMU1neXlPWF9XS0VQUlQzSlhfaUhqVzg2N2d3Sno1c1l1UUFJakdvZjFsNXJteF9vSEwtSjhWMFZCaXVlWUlQOFAySnVDZUNYbGJ5RG1hWElfSW53UFBJeUdaWml2eU1obGVMS096Yk9IeUR1d3NDRFpvQQ?oc=5",
+      "description": "Humber seagrass planting trial shows success    Denkstrom",
+      "image_url": "",
+      "source": "Denkstrom",
+      "category": "Wildlife & Conservation",
+      "published": "2026-12-23T08:00:00+00:00",
+      "age_hours": 38.6
+    },
+    {
+      "title": "The 26 Coolest Scientific Achievements of 2026 - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
+      "description": "The 26 Coolest Scientific Achievements of 2026    The New York Times",
+      "image_url": "",
+      "source": "The New York Times",
+      "category": "Science & Medicine",
+      "published": "2026-12-23T08:00:00+00:00",
+      "age_hours": 38.6
+    },
+    {
+      "title": "Archaeologists discover material culture artifacts in Azerbaijan's Aghsu - PHOTO - Apa.az",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWjlVbVp3RWpBbFNVLXZnRUEyOUZBZmRoeDR6czdwc21VVkRpN0E2dG1GT2Uza2lBcHhQRXFQOG9OMjdMUGVjWmxuNXg3RlRBcUtRU3hObjNMX1BXVEpyTF9NS3o4RE8zNF9JRUdUeXRHZFpRMGlDZl9TaXdMSUVXTkJpemZDOHFnSzU3RC1OOGxNVUpQa2NLYlAtSE9STFZYTl90VGpoM3R1WDhqbWs4cHhWT3REY01v?oc=5",
+      "description": "Archaeologists discover material culture artifacts in Azerbaijan's Aghsu - PHOTO    Apa.az",
+      "image_url": "",
+      "source": "Apa.az",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-23T06:30:00+00:00",
+      "age_hours": 40.1
     },
     {
       "title": "UAE 2026 in review: Milestones in sustainability, environmental conservation - Big News Network.com",
@@ -240,7 +320,17 @@
       "source": "Big News Network.com",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-23T05:48:00+00:00",
-      "age_hours": 31.7
+      "age_hours": 40.8
+    },
+    {
+      "title": "Why the Great Civilizations of Mesoamerica Never ‘Invented’ the Wheel - Yucatán Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3ZtQUpqZmdRdW45M2lrVkxpelgtaFZRd1FuQ0RRc0QxUTFGTlNRZHhKTTNkelFQMWNxU2VUNEMxUWZhWlU3VnFTdVJOQldCM1RDQTJPUWQ0Y1pIYjUwZUh6SW1GdDE5VWYybzFPQlNSMEhrSk5MMXhpRk1qZXpMMzlQMHNkQmhtUzZuazdZM05peWNiLWEwUWkxcDg?oc=5",
+      "description": "Why the Great Civilizations of Mesoamerica Never ‘Invented’ the Wheel    Yucatán Magazine",
+      "image_url": "",
+      "source": "Yucatán Magazine",
+      "category": "Archaeology & Anthropology",
+      "published": "2026-12-23T01:51:17+00:00",
+      "age_hours": 44.8
     },
     {
       "title": "Endocrine Society awards Baxter Prize to pioneer of innovative acromegaly drug - Endocrine Society",
@@ -250,7 +340,7 @@
       "source": "Endocrine Society",
       "category": "Science & Medicine",
       "published": "2026-12-22T22:08:11+00:00",
-      "age_hours": 39.4
+      "age_hours": 48.5
     },
     {
       "title": "The Biggest Medical Breakthroughs of 2026, According to UCLA Health Experts | Newswise - Newswise",
@@ -260,7 +350,7 @@
       "source": "Newswise",
       "category": "Science & Medicine",
       "published": "2026-12-22T22:05:00+00:00",
-      "age_hours": 39.4
+      "age_hours": 48.5
     },
     {
       "title": "2026 Science Advances Extend Cancer Survival and Space Travel - cwibc.co.id",
@@ -270,7 +360,7 @@
       "source": "cwibc.co.id",
       "category": "Science & Medicine",
       "published": "2026-12-22T21:50:00+00:00",
-      "age_hours": 39.7
+      "age_hours": 48.8
     },
     {
       "title": "With her education and fellowship, Montana State student aspires to improve maternal health outcomes for Indigenous families - Montana State University",
@@ -280,7 +370,7 @@
       "source": "Montana State University",
       "category": "Science & Medicine",
       "published": "2026-12-22T21:12:50+00:00",
-      "age_hours": 40.3
+      "age_hours": 49.4
     },
     {
       "title": "Protecting the environment, strengthening Michigan communities: 2026 highlights and eight years of progress - State of Michigan (.gov)",
@@ -290,7 +380,7 @@
       "source": "State of Michigan (.gov)",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-22T21:07:41+00:00",
-      "age_hours": 40.4
+      "age_hours": 49.5
     },
     {
       "title": "Scientists Advance Cancer Treatment and Lunar Exploration in 2026 - BeritaJejaring.co.id",
@@ -300,7 +390,7 @@
       "source": "BeritaJejaring.co.id",
       "category": "Science & Medicine",
       "published": "2026-12-22T20:29:00+00:00",
-      "age_hours": 41.0
+      "age_hours": 50.1
     },
     {
       "title": "UT Southwestern, InterAct Therapeutics chosen for FDA’s expedited drug trial program - UT Southwestern",
@@ -310,7 +400,7 @@
       "source": "UT Southwestern",
       "category": "Science & Medicine",
       "published": "2026-12-22T20:27:48+00:00",
-      "age_hours": 41.0
+      "age_hours": 50.1
     },
     {
       "title": "New legislation advances healthy rivers and coasts in the United States - The Nature Conservancy",
@@ -320,7 +410,7 @@
       "source": "The Nature Conservancy",
       "category": "Environment & Climate Solutions",
       "published": "2026-12-22T20:03:25+00:00",
-      "age_hours": 41.4
+      "age_hours": 50.5
     },
     {
       "title": "The year we had: Our School of Medicine’s 2026 in review - Today@Wayne",
@@ -330,7 +420,7 @@
       "source": "Today@Wayne",
       "category": "Science & Medicine",
       "published": "2026-12-22T18:08:18+00:00",
-      "age_hours": 43.4
+      "age_hours": 52.5
     },
     {
       "title": "Self-employment thru skills dev can improve living standards: minister - New Age BD",
@@ -340,7 +430,7 @@
       "source": "New Age BD",
       "category": "Economics & Statistics",
       "published": "2026-12-22T18:00:00+00:00",
-      "age_hours": 43.5
+      "age_hours": 52.6
     },
     {
       "title": "Cross-Canada health data platform led from St. Michael’s Hospital receives $23M for Ontario expansion - Unity Health Toronto",
@@ -350,7 +440,7 @@
       "source": "Unity Health Toronto",
       "category": "Science & Medicine",
       "published": "2026-12-22T17:32:00+00:00",
-      "age_hours": 44.0
+      "age_hours": 53.1
     },
     {
       "title": "The Ten Most Significant Science Stories of 2026 - Smithsonian Magazine",
@@ -360,7 +450,7 @@
       "source": "Smithsonian Magazine",
       "category": "Science & Medicine",
       "published": "2026-12-22T17:00:00+00:00",
-      "age_hours": 44.5
+      "age_hours": 53.6
     },
     {
       "title": "Major Boost for Nature as Barnet Council Secures Mayor of London’s Green Roots Funding - Barnet Council",
@@ -370,7 +460,7 @@
       "source": "Barnet Council",
       "category": "Wildlife & Conservation",
       "published": "2026-12-22T16:35:56+00:00",
-      "age_hours": 44.9
+      "age_hours": 54.0
     },
     {
       "title": "Westport author examines why medical breakthroughs take so long to reach patients - Westport Journal",
@@ -380,7 +470,7 @@
       "source": "Westport Journal",
       "category": "Science & Medicine",
       "published": "2026-12-22T16:10:35+00:00",
-      "age_hours": 45.3
+      "age_hours": 54.4
     },
     {
       "title": "US House Vote on Export Controls Shows Rare Bipartisan Alignment on China Policy - kalkine.ca",
@@ -390,7 +480,7 @@
       "source": "kalkine.ca",
       "category": "Politics & Public Policy",
       "published": "2026-12-22T15:51:00+00:00",
-      "age_hours": 45.7
+      "age_hours": 54.8
     },
     {
       "title": "TRI Talks Translational Science Shows Impact of Research in Arkansas - UAMS News",
@@ -400,7 +490,7 @@
       "source": "UAMS News",
       "category": "Science & Medicine",
       "published": "2026-12-22T15:10:03+00:00",
-      "age_hours": 46.3
+      "age_hours": 55.4
     },
     {
       "title": "Zaya Younan, CEO of El Septimo, Sees His Four-Year Scientific Studies Validated by Major International Medical Academies and Universities, Marking a Potentially Historic Breakthrough in the Cigar and Tobacco Industry - Business Insider",
@@ -410,7 +500,7 @@
       "source": "Business Insider",
       "category": "Science & Medicine",
       "published": "2026-12-22T15:00:00+00:00",
-      "age_hours": 46.5
+      "age_hours": 55.6
     },
     {
       "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great - Traverse City Record-Eagle",
@@ -420,7 +510,7 @@
       "source": "Traverse City Record-Eagle",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T14:23:46+00:00",
-      "age_hours": 47.1
+      "age_hours": 56.2
     },
     {
       "title": "Baptist Health Announces New Leader for Baptist Health Cancer Care - Baptist Health",
@@ -430,7 +520,7 @@
       "source": "Baptist Health",
       "category": "Science & Medicine",
       "published": "2026-12-22T14:00:43+00:00",
-      "age_hours": 47.5
+      "age_hours": 56.6
     },
     {
       "title": "India's science leap in 2026: The breakthroughs that pushed new boundaries - The Times of India",
@@ -440,7 +530,7 @@
       "source": "The Times of India",
       "category": "Science & Medicine",
       "published": "2026-12-22T13:00:00+00:00",
-      "age_hours": 48.5
+      "age_hours": 57.6
     },
     {
       "title": "2026’s Remarkable Wildlife Conservation Wins - News of Bahrain",
@@ -450,17 +540,7 @@
       "source": "News of Bahrain",
       "category": "Wildlife & Conservation",
       "published": "2026-12-22T12:58:16+00:00",
-      "age_hours": 48.5
-    },
-    {
-      "title": "CyberCatch Announces Commercialization Plan In Partnership With New Mexico State University (NMSU)'s Arrowhead Center For Quantum Resistant Technology - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPenJscHdZaE1USnFvMlBVMmtoWTAyOGZOQVAteW1LYmhHLTNMRTQtU2JOTElKcHZRSEx2dWxma3prN0lmSXg0eUFZNUtWWmc4Rk41ZkJQZ2RsekR1cG5lZlJxVEo0WHg0bFRPN1JfU1h6eC1iTldzelZxQlkxRG1RR01iVEVoTWFhYUJBeWVvWkNyc1gyUDdFN2Z0czVqby1uU3dKb05Ca1lxWFNjUG43cjdOd3Iya1QtRWJucjhFWngtSngxd2RDS2tkbENQYkpvcExpT29JUkI5UHQ3bXRJcS0wUnZpcTdZcHg3azFMQWVnYTlyMGxDa0VUcmdwcW9hZllsNnpqNFZ5UUpUQk1xU0djbFBzdkgyUWRMSDVlQ2NJUkVWLVduNGJqTkJSRXBNR29DSEdR?oc=5",
-      "description": "CyberCatch Announces Commercialization Plan In Partnership With New Mexico State University (NMSU)'s Arrowhead Center For Quantum Resistant Technology    TradingView",
-      "image_url": "",
-      "source": "TradingView",
-      "category": "Technology & Inventions",
-      "published": "2026-12-22T12:15:00+00:00",
-      "age_hours": 49.3
+      "age_hours": 57.6
     },
     {
       "title": "A scuba-diving spider, record-breaking puffins and signs of marine recovery: The Wildlife Trusts’ 2026 Marine Review highlights hope amid growing pressures on UK seas - The Wildlife Trusts",
@@ -470,17 +550,7 @@
       "source": "The Wildlife Trusts",
       "category": "Wildlife & Conservation",
       "published": "2026-12-22T12:00:00+00:00",
-      "age_hours": 49.5
-    },
-    {
-      "title": "A pancreatic cancer drug is one of the biggest breakthroughs of 2026 - Scientific American",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDlSUFI2U21obS1vanQ1TE5sekUtc2M5dnl2ODh1MktkZ0FkS1dQZHJSa1o3Y2Q3Mm9ldldlNGJSU2p2M2ZyNlNYZWJTNHBVa0dLdEhwRTJ0aEtRYng5bl95MWVxaU9rcU9fS3pRRlp1M2V3WVBySkNJZ3hGazV3aHE3dTFBamJJR2VtNjNzNWpwNXlDeU1UUjE1VmRNQndsc01DN0RLWFVWS1cxdjFUeVVB?oc=5",
-      "description": "A pancreatic cancer drug is one of the biggest breakthroughs of 2026    Scientific American",
-      "image_url": "",
-      "source": "Scientific American",
-      "category": "Science & Medicine",
-      "published": "2026-12-22T12:00:00+00:00",
-      "age_hours": 49.5
+      "age_hours": 58.6
     },
     {
       "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great - Ottumwa Courier",
@@ -490,7 +560,7 @@
       "source": "Ottumwa Courier",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T11:51:30+00:00",
-      "age_hours": 49.6
+      "age_hours": 58.7
     },
     {
       "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great - Bozeman Daily Chronicle",
@@ -500,7 +570,7 @@
       "source": "Bozeman Daily Chronicle",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T11:34:58+00:00",
-      "age_hours": 49.9
+      "age_hours": 59.0
     },
     {
       "title": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great - Audacy",
@@ -510,7 +580,7 @@
       "source": "Audacy",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T11:34:00+00:00",
-      "age_hours": 49.9
+      "age_hours": 59.0
     },
     {
       "title": "Greece Archaeological Discovery - Jackson Hole News&Guide",
@@ -520,7 +590,7 @@
       "source": "Jackson Hole News&Guide",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T11:27:35+00:00",
-      "age_hours": 50.0
+      "age_hours": 59.1
     },
     {
       "title": "New discovery of ancient boats in Bac Ninh: International experts say immediate preservation is necessary. - Vietnam.vn",
@@ -530,77 +600,7 @@
       "source": "Vietnam.vn",
       "category": "Archaeology & Anthropology",
       "published": "2026-12-22T08:24:45+00:00",
-      "age_hours": 53.1
-    },
-    {
-      "title": "Top 10 Most Famous Museums In India In 2027 - Inventiva",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHNHb2ZXYm1LNzYwNWI5RjdVekpaRFpLY0g2cUstdWotMmhHTG1reW1ESkJETHMtbUUzY2lQSGM0RnhFbWNSRWxEUlQ4RzQtZy1abXNxMFFQcm94emJRbjREQXo3LUxUWE96YUNXOElySzNuT0pFZ2wxTkZXT1dnVHFiTnNrdw?oc=5",
-      "description": "Top 10 Most Famous Museums In India In 2027    Inventiva",
-      "image_url": "",
-      "source": "Inventiva",
-      "category": "Archaeology & Anthropology",
-      "published": "2026-12-22T07:12:55+00:00",
-      "age_hours": 54.3
-    },
-    {
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques - Science Daily",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aeTYxWVlycERhbXZuLTV4XzFKaml6UXBRd2Vmd3BNQk55NnozdlByVnkwTXA2RTl1WVRPUG9vcWh1QVEybXNNUGtaTE80U2J0OElEbUg0dmw4Q3I1cW5GMVRaSWYyWUNfZm9VZVFBWQ?oc=5",
-      "description": "Boosting one protein helps the brain clear its own Alzheimer’s plaques    Science Daily",
-      "image_url": "",
-      "source": "Science Daily",
-      "category": "Science & Medicine",
-      "published": "2026-12-22T02:04:39+00:00",
-      "age_hours": 59.4
-    },
-    {
-      "title": "Huge pebble mosaic found at the school where Aristotle taught Alexander the Great - Archaeology News Online Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnVSVGtac3FqTWZyc001VjR4YVMwVUlZeVR0amdCT0FDb0R4MWo5bURfSlBNbzBtWlJCMlhWWG51U1A0Qkp4R0lDX0p1bWFYTVhaTVFzbnpfWTBRUU9ta0dxSEdjNjJDeE1QN0RoVmRvU0w1VkRVMmtjWVMxYmdJdG5XR0hDYWFsV1E?oc=5",
-      "description": "Huge pebble mosaic found at the school where Aristotle taught Alexander the Great    Archaeology News Online Magazine",
-      "image_url": "",
-      "source": "Archaeology News Online Magazine",
-      "category": "Archaeology & Anthropology",
-      "published": "2026-12-21T21:41:43+00:00",
-      "age_hours": 63.8
-    },
-    {
-      "title": "Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87 - Johns Hopkins University",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMGNKU01xVmMyNjZCLUVhNGxOQmtHZ0kzbnJmUGc1X3pubkNmSHFuQkdxZWpsVHk3R05vYm5Ib2c1QXdrRFdPeHF5OTBONkRMUWhtT3ZkRXN6S3lqWUJjLWIzVDdvUEdLc2hSbkNsTEc5c0J3bHUxOVZ4aw?oc=5",
-      "description": "Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87    Johns Hopkins University",
-      "image_url": "",
-      "source": "Johns Hopkins University",
-      "category": "Science & Medicine",
-      "published": "2026-12-21T20:15:00+00:00",
-      "age_hours": 65.3
-    },
-    {
-      "title": "University of Maryland Greenebaum Comprehensive Cancer Center leader elected to serve as future ASCO president - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FRWpaREhUS1EybUtFRUpfamhPNHlDX01QTkZZMWRpQm1tUG5VNUVndkQwY1ZVenh6UFRDdHNtTkJkOVM4X2ZPb3FFOWtZVjgxWjlya2VQbzk1NXBZ?oc=5",
-      "description": "University of Maryland Greenebaum Comprehensive Cancer Center leader elected to serve as future ASCO president    EurekAlert!",
-      "image_url": "",
-      "source": "EurekAlert!",
-      "category": "Science & Medicine",
-      "published": "2026-12-21T19:48:12+00:00",
-      "age_hours": 65.7
-    },
-    {
-      "title": "How a Galápagos flycatcher is winning the battle against habitat loss - Mongabay",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGdCV2x5eWJCUkhsa1lHRUFGTlBpaERzV3VjS2p2M0lEbzd6TG1EZVdkYlhlRHFoZ1huNHJjZ1hkdm40a0R1VjBkb2JxV3BzTVVteXJfM2JpX0tPY1NZUXdkaGZNekVBdUJ0X1hsMm9aSXU0ZmlnMFozOVhFUHZfWlVDZ0gyMFFCbjBJYUtFU1VQWWR3RTRhUEpkcEdXa3ZFMkNTWGdab9IBrAFBVV95cUxOcWtQVlRQZzRtYU5DYUlNWnIwMHFyQklISGFLUDQtZDNrb1g0WTk3MzJ4UDlrV1J6dTZVd2ZzV2k4MVBGVV91NkpjYkdIc0ZZaFRRT1l0dmxMZjE5UDVLbVlxbDZGdDRVLUNMQXEyMlpEWXpaa0dvOVVUM0gxQkZQb0Q3MHdIRnRORmhwaXpHVklSWHpCNkh1V0tBTV9Nc2ZPSWZKSXZkSl8zdjUw?oc=5",
-      "description": "How a Galápagos flycatcher is winning the battle against habitat loss    Mongabay",
-      "image_url": "",
-      "source": "Mongabay",
-      "category": "Wildlife & Conservation",
-      "published": "2026-12-21T19:27:47+00:00",
-      "age_hours": 66.0
-    },
-    {
-      "title": "Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5",
-      "description": "Researchers Develop Experimental mRNA Therapy for Schizophrenia    Mount Sinai",
-      "image_url": "",
-      "source": "Mount Sinai",
-      "category": "Science & Medicine",
-      "published": "2026-12-21T17:20:40+00:00",
-      "age_hours": 68.2
+      "age_hours": 62.2
     }
   ]
 }
